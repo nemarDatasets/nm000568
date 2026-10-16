@@ -1,0 +1,31 @@
+{
+  "TaskName": "sleep",
+  "SamplingFrequency": 2000.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "scalp electrode at Fz (International 10-20 system), UCLA (Weiss et al. 2022, Methods)",
+  "RecordingDuration": 600.0,
+  "RecordingType": "epoched",
+  "Manufacturer": "Nihon Kohden",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 90,
+  "DBSChannelCount": 0,
+  "EEGChannelCount": 5,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 2,
+  "MiscChannelCount": 9,
+  "TriggerChannelCount": 1,
+  "ManufacturersModelName": "JE-120 (256-channel long-term monitoring system)",
+  "HardwareFilters": {
+    "Recording bandwidth": {
+      "LowCutoff": 0.1,
+      "HighCutoff": 600,
+      "Source": "Weiss et al. 2022, Methods"
+    }
+  },
+  "TaskDescription": "Interictal iEEG during NREM sleep: one 10-min block selected from the first or second night after implantation (Weiss et al. 2022, Methods). No task.",
+  "InstitutionName": "University of California, Los Angeles",
+  "EpochLength": 600.0,
+  "ElectricalStimulation": false
+}

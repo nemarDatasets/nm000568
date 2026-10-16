@@ -1,0 +1,32 @@
+# Interictal NREM-sleep stereo-EEG used in Weiss et al. 2022 (fast-ripple propagation)
+
+Released on Zenodo by Weiss, Shennan as "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges" (doi:10.5281/zenodo.6529724 and Part II doi:10.5281/zenodo.6532325, CC BY 4.0):
+"Raw iEEG files recorded from SEEG contacts recorded at 2 kHz used in the paper and processed by the scripts provided at
+https://github.com/shenweiss/publishedcode". Paper: Weiss SA, Sheybani L, Seenarine N, Fried I, Wu C, Sharan A, Engel J Jr,
+Sperling MR, Nir Y, Staba RJ. Delta oscillation coupled propagating fast ripples precede epileptiform discharges in patients
+with focal epilepsy. Neurobiology of Disease 2022;175:105928 (doi:10.1016/j.nbd.2022.105928).
+
+## Content
+47 recordings (7.8333 h), 12 patients: sub-474 (3), sub-481 (6), sub-IO002J (3), sub-IO005J (5), sub-IO006J (6), sub-IO015J (4), sub-IO018J (4), sub-IO019J (2), sub-IO022J (3), sub-TJU4110 (3), sub-TJU4145 (6), sub-TJU4163 (2).
+Each source .mat is one 10-min block (1,200,000-1,200,001 samples at 2000 Hz). Per the paper, blocks are interictal iEEG
+with predominantly large-amplitude delta slow waves of NREM sleep, selected from the first or second night after implantation
+(task label `sleep`). Recorded with a Nihon Kohden JE-120 system (0.1-600 Hz); UCLA recordings referenced to a scalp
+electrode at Fz, TJU recordings to a white-matter contact. Of the paper's 46 patients, only these 12 are in the release.
+`run-NN` = the block number in the source file name (`scans.tsv` gives the source file for every recording).
+
+## Conversion
+Values are written as BrainVision IEEE float32 in microvolts. The release stores float64 values that are not on the Nihon
+Kohden 16-bit grid, so the float32 cast is the only change (max relative error < 1e-6, checked by MNE read-back per file).
+IO015J and IO022J files are in volts in the release and were scaled to microvolts. The last row of the 6529724 files,
+labelled "EDF Annotations" (EDF+ annotation bytes cast to numbers), is not a signal and was dropped; no events are provided.
+Labels: "POL "/"EEG " prefixes and "-Ref" suffixes removed. Contacts are SEEG (group = electrode letters). ECG/EMG/EOG,
+scalp EEG (10-20 names without a same-named depth electrode), and Nihon Kohden auxiliary or default-labelled inputs
+(DC, SpO2, EtCO2, pulse, BP, E, C##/D## input numbers, numeric or empty labels) are typed accordingly (MISC with a
+description); channels that are flat in a file are marked bad. Contact coordinates are not part of this release
+(see the authors' separate record doi:10.5281/zenodo.6451900); electrodes.tsv lists contact names only.
+
+## sourcedata/zenodo/
+Zenodo record metadata of both records and the md5 verification of the 49 downloaded files.
+
+## Ethics
+Institutional review boards of Thomas Jefferson University and University of California, Los Angeles; informed consent at each clinical centre (Weiss et al. 2022, Methods).

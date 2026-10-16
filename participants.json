@@ -1,0 +1,15 @@
+{
+  "participant_id": {
+    "Description": "patient code as used in the release file names"
+  },
+  "site": {
+    "Description": "recording centre, inferred from the code scheme (3-digit UCLA patient numbers; IO###J / TJU#### Thomas Jefferson University codes). The paper pools 19 UCLA and 27 TJU patients.",
+    "Levels": {
+      "UCLA": "University of California, Los Angeles",
+      "TJU": "Thomas Jefferson University"
+    }
+  },
+  "n_blocks": {
+    "Description": "number of 10-min recording blocks of this patient in the release"
+  }
+}

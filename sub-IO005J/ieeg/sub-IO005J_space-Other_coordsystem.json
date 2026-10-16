@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "No contact coordinates are part of this release (contact MNI coordinates are in the authors' separate MongoDB JSON record, doi:10.5281/zenodo.6451900, not included). group = depth-electrode label (letters of the contact name)."
+}

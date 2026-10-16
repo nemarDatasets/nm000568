@@ -1,0 +1,43 @@
+{
+  "Name": "Weiss-FR-propagation-SEEG: interictal NREM-sleep stereo-EEG (2 kHz) from UCLA and Thomas Jefferson University epilepsy patients",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Weiss, Shennan"
+  ],
+  "HowToAcknowledge": "Cite the Zenodo records doi:10.5281/zenodo.6529724 and doi:10.5281/zenodo.6532325 (Weiss, Shennan) and Weiss et al., Neurobiology of Disease 2022;175:105928 (doi:10.1016/j.nbd.2022.105928).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.6529724",
+    "https://doi.org/10.5281/zenodo.6532325",
+    "https://doi.org/10.1016/j.nbd.2022.105928",
+    "https://github.com/shenweiss/publishedcode"
+  ],
+  "EthicsApprovals": [
+    "Institutional review boards of Thomas Jefferson University and University of California, Los Angeles; informed consent at each clinical centre (Weiss et al. 2022, Methods)."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.6529724",
+      "URL": "https://zenodo.org/records/6529724"
+    },
+    {
+      "DOI": "doi:10.5281/zenodo.6532325",
+      "URL": "https://zenodo.org/records/6532325"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "d1k011_convert.py",
+      "Description": "MAT (v5 / v7.3) -> BrainVision IEEE float32 in microvolts; 'EDF Annotations' rows dropped. Code in code/."
+    }
+  ],
+  "Keywords": [
+    "stereo-EEG",
+    "epilepsy",
+    "fast ripples",
+    "high-frequency oscillations",
+    "NREM sleep",
+    "interictal"
+  ]
+}

@@ -1,0 +1,111 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	status	status_description	description
+RA1	SEEG	µV	0.1	600	2000.0	RA	good	n/a	n/a
+RA2	SEEG	µV	0.1	600	2000.0	RA	good	n/a	n/a
+RA3	SEEG	µV	0.1	600	2000.0	RA	good	n/a	n/a
+RA4	SEEG	µV	0.1	600	2000.0	RA	good	n/a	n/a
+RA5	SEEG	µV	0.1	600	2000.0	RA	good	n/a	n/a
+RA6	SEEG	µV	0.1	600	2000.0	RA	good	n/a	n/a
+RA7	SEEG	µV	0.1	600	2000.0	RA	good	n/a	n/a
+RA8	SEEG	µV	0.1	600	2000.0	RA	good	n/a	n/a
+REC1	SEEG	µV	0.1	600	2000.0	REC	good	n/a	n/a
+REC2	SEEG	µV	0.1	600	2000.0	REC	good	n/a	n/a
+REC5	SEEG	µV	0.1	600	2000.0	REC	good	n/a	n/a
+REC6	SEEG	µV	0.1	600	2000.0	REC	good	n/a	n/a
+REC7	SEEG	µV	0.1	600	2000.0	REC	good	n/a	n/a
+RMH1	SEEG	µV	0.1	600	2000.0	RMH	good	n/a	n/a
+RMH2	SEEG	µV	0.1	600	2000.0	RMH	good	n/a	n/a
+RMH3	SEEG	µV	0.1	600	2000.0	RMH	good	n/a	n/a
+RMH4	SEEG	µV	0.1	600	2000.0	RMH	good	n/a	n/a
+RMH5	SEEG	µV	0.1	600	2000.0	RMH	good	n/a	n/a
+RMH6	SEEG	µV	0.1	600	2000.0	RMH	good	n/a	n/a
+E	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden 'E' input as released (not an iEEG contact)
+RMH7	SEEG	µV	0.1	600	2000.0	RMH	good	n/a	n/a
+RPHG1	SEEG	µV	0.1	600	2000.0	RPHG	good	n/a	n/a
+REC3	SEEG	µV	0.1	600	2000.0	REC	good	n/a	n/a
+REC4	SEEG	µV	0.1	600	2000.0	REC	good	n/a	n/a
+RPHG2	SEEG	µV	0.1	600	2000.0	RPHG	good	n/a	n/a
+RPHG3	SEEG	µV	0.1	600	2000.0	RPHG	good	n/a	n/a
+RPHG4	SEEG	µV	0.1	600	2000.0	RPHG	good	n/a	n/a
+RPHG5	SEEG	µV	0.1	600	2000.0	RPHG	good	n/a	n/a
+RPHG6	SEEG	µV	0.1	600	2000.0	RPHG	good	n/a	n/a
+RPHG7	SEEG	µV	0.1	600	2000.0	RPHG	good	n/a	n/a
+RAC1	SEEG	µV	0.1	600	2000.0	RAC	good	n/a	n/a
+RAC2	SEEG	µV	0.1	600	2000.0	RAC	good	n/a	n/a
+RAC3	SEEG	µV	0.1	600	2000.0	RAC	good	n/a	n/a
+RAC4	SEEG	µV	0.1	600	2000.0	RAC	good	n/a	n/a
+RAC5	SEEG	µV	0.1	600	2000.0	RAC	good	n/a	n/a
+RAC6	SEEG	µV	0.1	600	2000.0	RAC	good	n/a	n/a
+RAC7	SEEG	µV	0.1	600	2000.0	RAC	good	n/a	n/a
+DC01	MISC	µV	0.1	600	2000.0	n/a	good	n/a	auxiliary Nihon Kohden input (DC/SpO2/EtCO2/pulse/BP) as released
+DC02	MISC	µV	0.1	600	2000.0	n/a	good	n/a	auxiliary Nihon Kohden input (DC/SpO2/EtCO2/pulse/BP) as released
+DC03	MISC	µV	0.1	600	2000.0	n/a	good	n/a	auxiliary Nihon Kohden input (DC/SpO2/EtCO2/pulse/BP) as released
+DC04	MISC	µV	0.1	600	2000.0	n/a	good	n/a	auxiliary Nihon Kohden input (DC/SpO2/EtCO2/pulse/BP) as released
+SpO2	MISC	µV	0.1	600	2000.0	n/a	bad	flat: all samples identical	auxiliary Nihon Kohden input (DC/SpO2/EtCO2/pulse/BP) as released
+EtCO2	MISC	µV	0.1	600	2000.0	n/a	bad	flat: all samples identical	auxiliary Nihon Kohden input (DC/SpO2/EtCO2/pulse/BP) as released
+Pulse	MISC	µV	0.1	600	2000.0	n/a	bad	flat: all samples identical	auxiliary Nihon Kohden input (DC/SpO2/EtCO2/pulse/BP) as released
+RAC8	SEEG	µV	0.1	600	2000.0	RAC	good	n/a	n/a
+LA1	SEEG	µV	0.1	600	2000.0	LA	good	n/a	n/a
+LA2	SEEG	µV	0.1	600	2000.0	LA	good	n/a	n/a
+LA3	SEEG	µV	0.1	600	2000.0	LA	good	n/a	n/a
+LA4	SEEG	µV	0.1	600	2000.0	LA	good	n/a	n/a
+LA5	SEEG	µV	0.1	600	2000.0	LA	good	n/a	n/a
+LA6	SEEG	µV	0.1	600	2000.0	LA	good	n/a	n/a
+LA7	SEEG	µV	0.1	600	2000.0	LA	good	n/a	n/a
+LA8	SEEG	µV	0.1	600	2000.0	LA	good	n/a	n/a
+LEC1	SEEG	µV	0.1	600	2000.0	LEC	good	n/a	n/a
+LEC2	SEEG	µV	0.1	600	2000.0	LEC	good	n/a	n/a
+LEC3	SEEG	µV	0.1	600	2000.0	LEC	good	n/a	n/a
+LEC4	SEEG	µV	0.1	600	2000.0	LEC	good	n/a	n/a
+LEC5	SEEG	µV	0.1	600	2000.0	LEC	good	n/a	n/a
+LEC6	SEEG	µV	0.1	600	2000.0	LEC	good	n/a	n/a
+LEC7	SEEG	µV	0.1	600	2000.0	LEC	good	n/a	n/a
+LMH1	SEEG	µV	0.1	600	2000.0	LMH	good	n/a	n/a
+LMH2	SEEG	µV	0.1	600	2000.0	LMH	good	n/a	n/a
+LMH3	SEEG	µV	0.1	600	2000.0	LMH	good	n/a	n/a
+LMH4	SEEG	µV	0.1	600	2000.0	LMH	good	n/a	n/a
+LMH5	SEEG	µV	0.1	600	2000.0	LMH	good	n/a	n/a
+LMH6	SEEG	µV	0.1	600	2000.0	LMH	good	n/a	n/a
+LMH7	SEEG	µV	0.1	600	2000.0	LMH	good	n/a	n/a
+LFSG1	SEEG	µV	0.1	600	2000.0	LFSG	good	n/a	n/a
+LFSG2	SEEG	µV	0.1	600	2000.0	LFSG	good	n/a	n/a
+LFSG3	SEEG	µV	0.1	600	2000.0	LFSG	good	n/a	n/a
+LFSG4	SEEG	µV	0.1	600	2000.0	LFSG	good	n/a	n/a
+LFSG5	SEEG	µV	0.1	600	2000.0	LFSG	good	n/a	n/a
+LFSG6	SEEG	µV	0.1	600	2000.0	LFSG	good	n/a	n/a
+LFSG7	SEEG	µV	0.1	600	2000.0	LFSG	good	n/a	n/a
+LOF1	SEEG	µV	0.1	600	2000.0	LOF	good	n/a	n/a
+LOF2	SEEG	µV	0.1	600	2000.0	LOF	good	n/a	n/a
+LOF3	SEEG	µV	0.1	600	2000.0	LOF	good	n/a	n/a
+LOF4	SEEG	µV	0.1	600	2000.0	LOF	good	n/a	n/a
+LOF5	SEEG	µV	0.1	600	2000.0	LOF	good	n/a	n/a
+LOF6	SEEG	µV	0.1	600	2000.0	LOF	good	n/a	n/a
+LOF7	SEEG	µV	0.1	600	2000.0	LOF	good	n/a	n/a
+LOF8	SEEG	µV	0.1	600	2000.0	LOF	good	n/a	n/a
+LAC1	SEEG	µV	0.1	600	2000.0	LAC	good	n/a	n/a
+LAC2	SEEG	µV	0.1	600	2000.0	LAC	good	n/a	n/a
+LAC3	SEEG	µV	0.1	600	2000.0	LAC	good	n/a	n/a
+LAC4	SEEG	µV	0.1	600	2000.0	LAC	good	n/a	n/a
+LAC5	SEEG	µV	0.1	600	2000.0	LAC	good	n/a	n/a
+LAC6	SEEG	µV	0.1	600	2000.0	LAC	good	n/a	n/a
+LAC7	SEEG	µV	0.1	600	2000.0	LAC	good	n/a	n/a
+LAC8	SEEG	µV	0.1	600	2000.0	LAC	good	n/a	n/a
+ROF1	SEEG	µV	0.1	600	2000.0	ROF	good	n/a	n/a
+ROF2	SEEG	µV	0.1	600	2000.0	ROF	good	n/a	n/a
+ROF3	SEEG	µV	0.1	600	2000.0	ROF	good	n/a	n/a
+ROF4	SEEG	µV	0.1	600	2000.0	ROF	good	n/a	n/a
+ROF5	SEEG	µV	0.1	600	2000.0	ROF	good	n/a	n/a
+ROF6	SEEG	µV	0.1	600	2000.0	ROF	good	n/a	n/a
+ROF7	SEEG	µV	0.1	600	2000.0	ROF	good	n/a	n/a
+ROF8	SEEG	µV	0.1	600	2000.0	ROF	good	n/a	n/a
+C3	EEG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+C4	EEG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+PZ	EEG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+EZ	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden 'EZ' input as released (not an iEEG contact)
+EMG1	EMG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+EMG2	EMG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+EOG1	EOG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+EOG2	EOG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+A1	EEG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+A2	EEG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+EKG	ECG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+TTLS	TRIG	µV	0.1	600	2000.0	n/a	good	n/a	TTL input as released

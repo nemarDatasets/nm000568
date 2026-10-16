@@ -1,0 +1,220 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	status	status_description	description
+LF1	SEEG	µV	0.1	600	2000.0	LF	good	n/a	n/a
+LF2	SEEG	µV	0.1	600	2000.0	LF	good	n/a	n/a
+LF3	SEEG	µV	0.1	600	2000.0	LF	good	n/a	n/a
+LF4	SEEG	µV	0.1	600	2000.0	LF	good	n/a	n/a
+LF5	SEEG	µV	0.1	600	2000.0	LF	good	n/a	n/a
+LF6	SEEG	µV	0.1	600	2000.0	LF	good	n/a	n/a
+LF7	SEEG	µV	0.1	600	2000.0	LF	good	n/a	n/a
+LF8	SEEG	µV	0.1	600	2000.0	LF	good	n/a	n/a
+LPMS1	SEEG	µV	0.1	600	2000.0	LPMS	good	n/a	n/a
+LPMS2	SEEG	µV	0.1	600	2000.0	LPMS	good	n/a	n/a
+LPMS5	SEEG	µV	0.1	600	2000.0	LPMS	good	n/a	n/a
+LPMS6	SEEG	µV	0.1	600	2000.0	LPMS	good	n/a	n/a
+LPMS7	SEEG	µV	0.1	600	2000.0	LPMS	good	n/a	n/a
+LPMS8	SEEG	µV	0.1	600	2000.0	LPMS	good	n/a	n/a
+LPMS9	SEEG	µV	0.1	600	2000.0	LPMS	good	n/a	n/a
+LPMS10	SEEG	µV	0.1	600	2000.0	LPMS	good	n/a	n/a
+LPMI1	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI2	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI3	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+E	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden 'E' input as released (not an iEEG contact)
+LPMI4	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI5	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMS3	SEEG	µV	0.1	600	2000.0	LPMS	good	n/a	n/a
+LPMS4	SEEG	µV	0.1	600	2000.0	LPMS	good	n/a	n/a
+LPMI6	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI7	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI8	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI9	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI10	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI11	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI12	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI13	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LPMI14	SEEG	µV	0.1	600	2000.0	LPMI	good	n/a	n/a
+LS1	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LS2	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LS3	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LS4	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+DC01	MISC	µV	0.1	600	2000.0	n/a	good	n/a	auxiliary Nihon Kohden input (DC/SpO2/EtCO2/pulse/BP) as released
+DC02	MISC	µV	0.1	600	2000.0	n/a	good	n/a	auxiliary Nihon Kohden input (DC/SpO2/EtCO2/pulse/BP) as released
+LS5	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LS6	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LS7	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LS8	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LS9	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LS10	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LS11	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LS12	SEEG	µV	0.1	600	2000.0	LS	good	n/a	n/a
+LM1	SEEG	µV	0.1	600	2000.0	LM	good	n/a	n/a
+LM2	SEEG	µV	0.1	600	2000.0	LM	good	n/a	n/a
+LM3	SEEG	µV	0.1	600	2000.0	LM	good	n/a	n/a
+LM4	SEEG	µV	0.1	600	2000.0	LM	good	n/a	n/a
+LM5	SEEG	µV	0.1	600	2000.0	LM	good	n/a	n/a
+LM6	SEEG	µV	0.1	600	2000.0	LM	good	n/a	n/a
+LM7	SEEG	µV	0.1	600	2000.0	LM	good	n/a	n/a
+LM8	SEEG	µV	0.1	600	2000.0	LM	good	n/a	n/a
+RPST1	SEEG	µV	0.1	600	2000.0	RPST	good	n/a	n/a
+RPST2	SEEG	µV	0.1	600	2000.0	RPST	good	n/a	n/a
+RPST3	SEEG	µV	0.1	600	2000.0	RPST	good	n/a	n/a
+RPST4	SEEG	µV	0.1	600	2000.0	RPST	good	n/a	n/a
+RPST5	SEEG	µV	0.1	600	2000.0	RPST	good	n/a	n/a
+RPST6	SEEG	µV	0.1	600	2000.0	RPST	good	n/a	n/a
+RPST7	SEEG	µV	0.1	600	2000.0	RPST	good	n/a	n/a
+RPST8	SEEG	µV	0.1	600	2000.0	RPST	good	n/a	n/a
+RPST9	SEEG	µV	0.1	600	2000.0	RPST	good	n/a	n/a
+RPST10	SEEG	µV	0.1	600	2000.0	RPST	good	n/a	n/a
+EKG1	ECG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+EKG2	ECG	µV	0.1	600	2000.0	n/a	good	n/a	n/a
+RJ1	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ2	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ3	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ4	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ5	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ6	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ7	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ8	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ9	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ10	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ11	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ12	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ13	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ14	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ15	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RJ16	SEEG	µV	0.1	600	2000.0	RJ	good	n/a	n/a
+RS1	SEEG	µV	0.1	600	2000.0	RS	good	n/a	n/a
+RS2	SEEG	µV	0.1	600	2000.0	RS	good	n/a	n/a
+RS3	SEEG	µV	0.1	600	2000.0	RS	good	n/a	n/a
+RS4	SEEG	µV	0.1	600	2000.0	RS	good	n/a	n/a
+RS5	SEEG	µV	0.1	600	2000.0	RS	good	n/a	n/a
+RS6	SEEG	µV	0.1	600	2000.0	RS	good	n/a	n/a
+RS7	SEEG	µV	0.1	600	2000.0	RS	good	n/a	n/a
+RS8	SEEG	µV	0.1	600	2000.0	RS	good	n/a	n/a
+RS9	SEEG	µV	0.1	600	2000.0	RS	good	n/a	n/a
+RS10	SEEG	µV	0.1	600	2000.0	RS	good	n/a	n/a
+RMS1	SEEG	µV	0.1	600	2000.0	RMS	good	n/a	n/a
+RMS2	SEEG	µV	0.1	600	2000.0	RMS	good	n/a	n/a
+RMS3	SEEG	µV	0.1	600	2000.0	RMS	good	n/a	n/a
+RMS4	SEEG	µV	0.1	600	2000.0	RMS	good	n/a	n/a
+RMS5	SEEG	µV	0.1	600	2000.0	RMS	good	n/a	n/a
+RMS6	SEEG	µV	0.1	600	2000.0	RMS	good	n/a	n/a
+RMS7	SEEG	µV	0.1	600	2000.0	RMS	good	n/a	n/a
+RMS8	SEEG	µV	0.1	600	2000.0	RMS	good	n/a	n/a
+RMS9	SEEG	µV	0.1	600	2000.0	RMS	good	n/a	n/a
+RMS10	SEEG	µV	0.1	600	2000.0	RMS	good	n/a	n/a
+RPMS1	SEEG	µV	0.1	600	2000.0	RPMS	good	n/a	n/a
+RPMS2	SEEG	µV	0.1	600	2000.0	RPMS	good	n/a	n/a
+RPMS3	SEEG	µV	0.1	600	2000.0	RPMS	good	n/a	n/a
+RPMS4	SEEG	µV	0.1	600	2000.0	RPMS	good	n/a	n/a
+RPMS5	SEEG	µV	0.1	600	2000.0	RPMS	good	n/a	n/a
+RPMS6	SEEG	µV	0.1	600	2000.0	RPMS	good	n/a	n/a
+RPMS7	SEEG	µV	0.1	600	2000.0	RPMS	good	n/a	n/a
+RPMS8	SEEG	µV	0.1	600	2000.0	RPMS	good	n/a	n/a
+RMI1	SEEG	µV	0.1	600	2000.0	RMI	good	n/a	n/a
+RMI2	SEEG	µV	0.1	600	2000.0	RMI	good	n/a	n/a
+RMI3	SEEG	µV	0.1	600	2000.0	RMI	good	n/a	n/a
+RMI4	SEEG	µV	0.1	600	2000.0	RMI	good	n/a	n/a
+RMI5	SEEG	µV	0.1	600	2000.0	RMI	good	n/a	n/a
+RMI6	SEEG	µV	0.1	600	2000.0	RMI	good	n/a	n/a
+RMI7	SEEG	µV	0.1	600	2000.0	RMI	good	n/a	n/a
+RMI8	SEEG	µV	0.1	600	2000.0	RMI	good	n/a	n/a
+RPMM1	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM2	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM3	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM4	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM5	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM6	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM7	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM8	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM9	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM10	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM11	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RPMM12	SEEG	µV	0.1	600	2000.0	RPMM	good	n/a	n/a
+RFO1	SEEG	µV	0.1	600	2000.0	RFO	good	n/a	n/a
+RFO2	SEEG	µV	0.1	600	2000.0	RFO	good	n/a	n/a
+RFO3	SEEG	µV	0.1	600	2000.0	RFO	good	n/a	n/a
+RFO4	SEEG	µV	0.1	600	2000.0	RFO	good	n/a	n/a
+RFO5	SEEG	µV	0.1	600	2000.0	RFO	good	n/a	n/a
+RFO6	SEEG	µV	0.1	600	2000.0	RFO	good	n/a	n/a
+RFO7	SEEG	µV	0.1	600	2000.0	RFO	good	n/a	n/a
+RFO8	SEEG	µV	0.1	600	2000.0	RFO	good	n/a	n/a
+RFS1	SEEG	µV	0.1	600	2000.0	RFS	good	n/a	n/a
+RFS2	SEEG	µV	0.1	600	2000.0	RFS	good	n/a	n/a
+RFS3	SEEG	µV	0.1	600	2000.0	RFS	good	n/a	n/a
+RFS4	SEEG	µV	0.1	600	2000.0	RFS	good	n/a	n/a
+RFS5	SEEG	µV	0.1	600	2000.0	RFS	good	n/a	n/a
+RFS6	SEEG	µV	0.1	600	2000.0	RFS	good	n/a	n/a
+RPMI1	SEEG	µV	0.1	600	2000.0	RPMI	good	n/a	n/a
+RPMI2	SEEG	µV	0.1	600	2000.0	RPMI	good	n/a	n/a
+RPMI3	SEEG	µV	0.1	600	2000.0	RPMI	good	n/a	n/a
+RPMI4	SEEG	µV	0.1	600	2000.0	RPMI	good	n/a	n/a
+RPMI5	SEEG	µV	0.1	600	2000.0	RPMI	good	n/a	n/a
+RPMI6	SEEG	µV	0.1	600	2000.0	RPMI	good	n/a	n/a
+RPMI7	SEEG	µV	0.1	600	2000.0	RPMI	good	n/a	n/a
+RPMI8	SEEG	µV	0.1	600	2000.0	RPMI	good	n/a	n/a
+RPMI9	SEEG	µV	0.1	600	2000.0	RPMI	good	n/a	n/a
+RPMI10	SEEG	µV	0.1	600	2000.0	RPMI	good	n/a	n/a
+RFI1	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI2	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI3	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI4	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI5	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI6	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI7	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI8	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI9	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI10	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI11	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI12	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI13	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+RFI14	SEEG	µV	0.1	600	2000.0	RFI	good	n/a	n/a
+ROFC1	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC2	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC3	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC4	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC5	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC6	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC7	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC8	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC9	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC10	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC11	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC12	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC13	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+ROFC14	SEEG	µV	0.1	600	2000.0	ROFC	good	n/a	n/a
+C53	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C54	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C55	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C56	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C57	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C58	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C59	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C60	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C61	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C62	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C63	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+C64	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D1	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D2	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D3	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D4	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D5	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D6	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D7	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D8	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D9	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D10	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D11	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D12	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D13	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D14	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D15	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D16	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D17	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D18	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D19	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D20	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D21	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D22	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D23	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
+D24	MISC	µV	0.1	600	2000.0	n/a	good	n/a	Nihon Kohden default input label (C/D + input number); not documented as an electrode contact
