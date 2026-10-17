@@ -10,6 +10,6 @@
     }
   },
   "n_blocks": {
-    "Description": "number of 10-min recording blocks of this patient in the release"
+    "Description": "number of distinct 10-min recording blocks of this patient in the release (sub-IO015J: the four released block files hold one identical recording, see README)"
   }
 }

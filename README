@@ -7,12 +7,20 @@ Sperling MR, Nir Y, Staba RJ. Delta oscillation coupled propagating fast ripples
 with focal epilepsy. Neurobiology of Disease 2022;175:105928 (doi:10.1016/j.nbd.2022.105928).
 
 ## Content
-47 recordings (7.8333 h), 12 patients: sub-474 (3), sub-481 (6), sub-IO002J (3), sub-IO005J (5), sub-IO006J (6), sub-IO015J (4), sub-IO018J (4), sub-IO019J (2), sub-IO022J (3), sub-TJU4110 (3), sub-TJU4145 (6), sub-TJU4163 (2).
+44 recordings (7.3333 h), 12 patients: sub-474 (3), sub-481 (6), sub-IO002J (3), sub-IO005J (5), sub-IO006J (6), sub-IO015J (1), sub-IO018J (4), sub-IO019J (2), sub-IO022J (3), sub-TJU4110 (3), sub-TJU4145 (6), sub-TJU4163 (2).
 Each source .mat is one 10-min block (1,200,000-1,200,001 samples at 2000 Hz). Per the paper, blocks are interictal iEEG
 with predominantly large-amplitude delta slow waves of NREM sleep, selected from the first or second night after implantation
 (task label `sleep`). Recorded with a Nihon Kohden JE-120 system (0.1-600 Hz); UCLA recordings referenced to a scalp
 electrode at Fz, TJU recordings to a white-matter contact. Of the paper's 46 patients, only these 12 are in the release.
-`run-NN` = the block number in the source file name (`scans.tsv` gives the source file for every recording).
+`run-NN` = the block number in the source file name (`scans.tsv` gives the source file for every recording);
+sub-IO015J has a single recording and no `run` entity (see below).
+
+## sub-IO015J: one recording released as four files
+Zenodo 6532325 contains IO015J_s1_block1.mat to IO015J_s1_block4.mat. The four files have different md5 checksums
+(MATLAB v7.3/HDF5 containers), but their `eeg_data` arrays (1,200,001 samples x 257 channels, float64) are
+byte-identical (sha256 of the array bytes a543fbdf953e3abbbe12a918bad0f8e105b6f756724329f25484e358a8e39aa7), so the release holds one 10-min recording of this
+patient, not four. It is included once, converted from IO015J_s1_block1.mat, as `sub-IO015J_task-sleep_ieeg`.
+Versions of this deposit before 2026-10-17 listed the same recording four times as run-01 to run-04.
 
 ## Conversion
 Values are written as BrainVision IEEE float32 in microvolts. The release stores float64 values that are not on the Nihon

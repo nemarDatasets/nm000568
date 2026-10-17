@@ -1,5 +1,2 @@
 filename	acq_time	source_file
-ieeg/sub-IO015J_task-sleep_run-01_ieeg.vhdr	n/a	6532325/IO015J_s1_block1.mat
-ieeg/sub-IO015J_task-sleep_run-02_ieeg.vhdr	n/a	6532325/IO015J_s1_block2.mat
-ieeg/sub-IO015J_task-sleep_run-03_ieeg.vhdr	n/a	6532325/IO015J_s1_block3.mat
-ieeg/sub-IO015J_task-sleep_run-04_ieeg.vhdr	n/a	6532325/IO015J_s1_block4.mat
+ieeg/sub-IO015J_task-sleep_ieeg.vhdr	n/a	6532325/IO015J_s1_block1.mat
