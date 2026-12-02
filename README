@@ -34,7 +34,7 @@ description); channels that are flat in a file are marked bad. Contact coordinat
 (see the authors' separate record doi:10.5281/zenodo.6451900); electrodes.tsv lists contact names only.
 
 ## sourcedata/zenodo/
-Zenodo record metadata of both records and the md5 verification of the 49 downloaded files.
+Zenodo record metadata of both records (`zenodo_6529724_record.json` and `zenodo_6532325_record.json`) and the MD5 verification table (`download_md5_verify.tsv`) listing all 49 public `.mat` source files (35 files from doi:10.5281/zenodo.6529724 and 14 files from doi:10.5281/zenodo.6532325). The 44 converted BIDS recordings (across 12 patients) correspond one-to-one to the public `.mat` recording blocks listed in each subject's `scans.tsv`, after deduplicating the four byte-identical `IO015J_s1_block1..4.mat` files (converted once from `IO015J_s1_block1.mat`) and using `IO015J_s1_chnames.mat` / `IO022J_s2_chnames.mat` solely for channel names.
 
 ## Ethics
 Institutional review boards of Thomas Jefferson University and University of California, Los Angeles; informed consent at each clinical centre (Weiss et al. 2022, Methods).
@@ -45,9 +45,9 @@ Weiss, Shennan. "Interictal NREM-sleep stereo-EEG used in Weiss et al. 2022 (fas
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: Institutional review boards of Thomas Jefferson University and University of California, Los Angeles; informed consent at each clinical centre (Weiss et al. 2022, Methods)..
+- Licence recorded for this deposit: CC-BY-4.0 (matching the upstream Zenodo records doi:10.5281/zenodo.6529724 and doi:10.5281/zenodo.6532325).
+- Ethics approvals recorded in dataset_description.json: Institutional review boards of Thomas Jefferson University and University of California, Los Angeles; informed consent at each clinical centre (Weiss et al. 2022, Methods).
 
 ## At a glance
 
-- 12 participant(s); task(s): sleep (conversion is signal-identical; details in Conversion below).
+- 12 participant(s); task(s): sleep (conversion is signal-identical; details in Conversion above).

@@ -1,3 +1,7 @@
+1.0.2 2026-12-02
+  - Removed redundant non-BIDS DatasetVersion key from dataset_description.json (retained Version 1.0.2).
+  - README: clarified CC-BY-4.0 licence lineage matching Zenodo records 10.5281/zenodo.6529724 and 10.5281/zenodo.6532325, fixed section cross-reference, and explicitly documented the 49 public Zenodo source .mat files (35 from 6529724, 14 from 6532325) mapped to the 44 converted recordings.
+
 1.0.1 2026-12-02
   - Enrichment: Name 'Weiss-FR-propagation-SEEG: interictal NREM-sleep stereo-EEG (2 kHz) from UCLA and Thomas Jefferson University epilepsy patients' -> author title.
   - Enrichment: SourceDatasets DOI bare.
