@@ -1,9 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Interictal NREM-sleep stereo-EEG used in Weiss et al. 2022 (fast-ripple propagation)",
+  "description": "Stereo-EEG recordings from 12 patients with focal epilepsy, comprising 44 ten-minute interictal blocks (7.3 h) sampled at 2 kHz during NREM sleep dominated by delta slow waves. The data are a signal-identical BIDS conversion of the Zenodo release accompanying a study of delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. Recordings come from UCLA and Thomas Jefferson University patients.",
+  "methods_description": "Intracranial SEEG was recorded with a Nihon Kohden JE-120 system (0.1-600 Hz) at 2 kHz. Ten-minute interictal NREM-sleep blocks were selected from the first or second night after implantation. UCLA recordings were referenced to a scalp electrode at Fz and TJU recordings to a white-matter contact. MAT files were converted to BrainVision float32 in microvolts.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Weiss, Shennan": {}
   },
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "fast ripples"
+    },
+    {
+      "term": "high-frequency oscillations"
+    },
+    {
+      "term": "NREM sleep"
+    },
+    {
+      "term": "interictal"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.6529724",
@@ -36,48 +63,23 @@
       "relation_type": "References"
     }
   ],
-  "title": "Weiss-FR-propagation-SEEG: interictal NREM-sleep stereo-EEG (2 kHz) from UCLA and Thomas Jefferson University epilepsy patients",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "35.10 GB (92 files)"
+    "35.10 GB (93 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Interictal stereo-EEG recordings sampled at 2 kHz from 12 patients with focal epilepsy at UCLA and Thomas Jefferson University. The dataset contains 47 ten-minute blocks (about 7.8 hours) of NREM sleep with predominant delta slow waves. It supports analysis of propagating fast ripples coupled to delta oscillations that precede epileptiform discharges. Data were converted to BrainVision format in microvolts.",
-  "methods_description": "Recordings were made with a Nihon Kohden JE-120 system (0.1-600 Hz bandpass) at 2000 Hz. UCLA recordings were referenced to a scalp Fz electrode and TJU recordings to a white-matter contact. Ten-minute interictal NREM sleep blocks were selected from the first or second night after implantation. Source MAT files were converted to BrainVision IEEE float32 in microvolts, and non-signal EDF annotation rows were dropped.",
-  "keywords": [
-    {
-      "term": "stereo-EEG"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "fast ripples"
-    },
-    {
-      "term": "high-frequency oscillations"
-    },
-    {
-      "term": "NREM sleep"
-    },
-    {
-      "term": "interictal"
-    }
-  ],
-  "source_hash": "fa7f638ebbbd2a6e023eb9ebaf7ff72084a043c1bdf1ef19c65d0fb4820dfcea"
+  "source_hash": "b7f655981d513d20519cb1907af710141ca855914c2a0af996623c43f876d74f"
 }
