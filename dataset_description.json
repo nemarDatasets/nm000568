@@ -1,5 +1,5 @@
 {
-  "Name": "Weiss-FR-propagation-SEEG: interictal NREM-sleep stereo-EEG (2 kHz) from UCLA and Thomas Jefferson University epilepsy patients",
+  "Name": "Interictal NREM-sleep stereo-EEG used in Weiss et al. 2022 (fast-ripple propagation)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -18,11 +18,11 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.6529724",
+      "DOI": "10.5281/zenodo.6529724",
       "URL": "https://zenodo.org/records/6529724"
     },
     {
-      "DOI": "doi:10.5281/zenodo.6532325",
+      "DOI": "10.5281/zenodo.6532325",
       "URL": "https://zenodo.org/records/6532325"
     }
   ],
@@ -39,5 +39,7 @@
     "high-frequency oscillations",
     "NREM sleep",
     "interictal"
-  ]
+  ],
+  "Version": "1.0.1",
+  "DatasetVersion": "1.0.1"
 }
