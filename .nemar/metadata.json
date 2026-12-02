@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Interictal NREM-sleep stereo-EEG used in Weiss et al. 2022 (fast-ripple propagation)",
-  "description": "Stereo-EEG recordings from 12 patients with focal epilepsy, comprising 44 ten-minute interictal blocks (7.3 h) sampled at 2 kHz during NREM sleep dominated by delta slow waves. The data are a signal-identical BIDS conversion of the Zenodo release accompanying a study of delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. Recordings come from UCLA and Thomas Jefferson University patients.",
-  "methods_description": "Intracranial SEEG was recorded with a Nihon Kohden JE-120 system (0.1-600 Hz) at 2 kHz. Ten-minute interictal NREM-sleep blocks were selected from the first or second night after implantation. UCLA recordings were referenced to a scalp electrode at Fz and TJU recordings to a white-matter contact. MAT files were converted to BrainVision float32 in microvolts.",
+  "description": "Stereo-EEG recordings of interictal NREM sleep from 12 patients with focal epilepsy, sampled at 2 kHz and organized into 44 ten-minute blocks. The data are a signal-identical BIDS conversion of the Zenodo release accompanying Weiss et al. 2022, which examined delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. Blocks were selected for large-amplitude delta slow waves during the first or second night after electrode implantation.",
+  "methods_description": "Recordings were made with a Nihon Kohden JE-120 system (0.1-600 Hz bandwidth, 2000 Hz sampling). UCLA recordings were referenced to a scalp electrode at Fz and TJU recordings to a white-matter contact. Source MATLAB files were converted to BrainVision float32 in microvolts, with EDF annotation rows dropped.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -81,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b7f655981d513d20519cb1907af710141ca855914c2a0af996623c43f876d74f"
+  "source_hash": "abf54e52aa02137bfd1c4d22ec88820a3365480ca1dcb9008593cc9752973e96"
 }
