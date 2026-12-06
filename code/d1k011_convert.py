@@ -11,8 +11,8 @@ from collections import Counter
 from multiprocessing import Pool
 import numpy as np
 
-R = os.environ.get("R", "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005")
-sys.path.insert(0, os.path.join(R, "harness"))
+R = os.environ.get("R", "<workspace>")
+sys.path.insert(0, os.path.join(R, "utilities"))
 from o5c_B_common import wtsv, wjson, wjson_any, dataset_description, bidsignore, ieeg_sidecar  # noqa
 
 W = os.path.join(R, "work/d1k-011"); SRC = os.path.join(W, "sourcedata_zenodo")
@@ -275,7 +275,7 @@ Zenodo record metadata of both records and the md5 verification of the 49 downlo
 """)
     cd = os.path.join(OUT, "code"); os.makedirs(cd, exist_ok=True)
     for f in ("d1k011_convert.py", "o5c_B_common.py"):
-        shutil.copyfile(os.path.join(R, "harness", f), os.path.join(cd, f))
+        shutil.copyfile(os.path.join(R, "utilities", f), os.path.join(cd, f))
     bidsignore(OUT, ["sourcedata/", "code/"])
     pub = {"licence": "CC-BY-4.0", "n_recordings": len(recs), "hours": tot / 3600, "roundtrip_all_ok": all(r["roundtrip"]["ok"] for r in recs),
            "recordings": [{k: v for k, v in r.items() if k not in ("chan",)} for r in recs]}

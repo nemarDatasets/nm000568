@@ -4,7 +4,7 @@ The conversion scripts were run on Voyager (SDSC) inside Kubernetes Jobs and kee
 
 | file | line | path as written | what it is / what to use |
 |---|---|---|---|
-| `code/d1k011_convert.py` | 14 | `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
-| `code/fix_20261017_io015j.py` | 13 | `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
-| `code/o5c_B_common.py` | 12 | `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
-| `code/b3w3_common.py` | 5 | `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
+| `code/d1k011_convert.py` | 14 | `<workspace>` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
+| `code/fix_20261017_io015j.py` | 13 | `<workspace>` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
+| `code/o5c_B_common.py` | 12 | `<workspace>` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
+| `code/b3w3_common.py` | 5 | `<workspace>` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |

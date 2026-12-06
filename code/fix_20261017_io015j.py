@@ -10,8 +10,8 @@ After the shell step (git rm run-02..04, git mv run-01 -> sub-IO015J_task-sleep_
 Usage: fix568_edit.py edit <bids> <probe.json> | fix568_edit.py rt <bids> <srcdir>"""
 import csv, hashlib, io, json, os, sys
 
-R = os.environ.get("R", "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005")
-sys.path.insert(0, os.path.join(R, "harness"))
+R = os.environ.get("R", "<workspace>")
+sys.path.insert(0, os.path.join(R, "utilities"))
 OLD = "sub-IO015J_task-sleep_run-01"
 NEW = "sub-IO015J_task-sleep"
 GONE = [f"sub-IO015J_task-sleep_run-{i:02d}" for i in (2, 3, 4)]

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Interictal NREM-sleep stereo-EEG used in Weiss et al. 2022 (fast-ripple propagation)",
+  "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
   "description": "Stereo-EEG recordings of interictal NREM sleep from 12 patients with focal epilepsy, sampled at 2 kHz and organized into 44 ten-minute blocks. The data are a signal-identical BIDS conversion of the Zenodo release accompanying Weiss et al. 2022, which examined delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. Blocks were selected for large-amplitude delta slow waves during the first or second night after electrode implantation.",
   "methods_description": "Recordings were made with a Nihon Kohden JE-120 system (0.1-600 Hz bandwidth, 2000 Hz sampling). UCLA recordings were referenced to a scalp electrode at Fz and TJU recordings to a white-matter contact. Source MATLAB files were converted to BrainVision float32 in microvolts, with EDF annotation rows dropped.",
   "license": "CC-BY-4.0",

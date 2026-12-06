@@ -1,53 +1,29 @@
-# Interictal NREM-sleep stereo-EEG used in Weiss et al. 2022 (fast-ripple propagation)
+# Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges
 
-Released on Zenodo by Weiss, Shennan as "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges" (doi:10.5281/zenodo.6529724 and Part II doi:10.5281/zenodo.6532325, CC BY 4.0):
-"Raw iEEG files recorded from SEEG contacts recorded at 2 kHz used in the paper and processed by the scripts provided at
-https://github.com/shenweiss/publishedcode". Paper: Weiss SA, Sheybani L, Seenarine N, Fried I, Wu C, Sharan A, Engel J Jr,
-Sperling MR, Nir Y, Staba RJ. Delta oscillation coupled propagating fast ripples precede epileptiform discharges in patients
-with focal epilepsy. Neurobiology of Disease 2022;175:105928 (doi:10.1016/j.nbd.2022.105928).
+## Overview
 
-## Content
-44 recordings (7.3333 h), 12 patients: sub-474 (3), sub-481 (6), sub-IO002J (3), sub-IO005J (5), sub-IO006J (6), sub-IO015J (1), sub-IO018J (4), sub-IO019J (2), sub-IO022J (3), sub-TJU4110 (3), sub-TJU4145 (6), sub-TJU4163 (2).
-Each source .mat is one 10-min block (1,200,000-1,200,001 samples at 2000 Hz). Per the paper, blocks are interictal iEEG
-with predominantly large-amplitude delta slow waves of NREM sleep, selected from the first or second night after implantation
-(task label `sleep`). Recorded with a Nihon Kohden JE-120 system (0.1-600 Hz); UCLA recordings referenced to a scalp
-electrode at Fz, TJU recordings to a white-matter contact. Of the paper's 46 patients, only these 12 are in the release.
-`run-NN` = the block number in the source file name (`scans.tsv` gives the source file for every recording);
-sub-IO015J has a single recording and no `run` entity (see below).
+BIDS-iEEG (`BIDS 1.10.0`, `DatasetType: raw`, BrainVision IEEE float32) conversion of the interictal NREM-sleep stereo-EEG (SEEG) recordings released on Zenodo by Shennan Weiss under "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges" (`doi:10.5281/zenodo.6529724`, https://zenodo.org/records/6529724, and Part II `doi:10.5281/zenodo.6532325`, https://zenodo.org/records/6532325; both `CC-BY-4.0`).
 
-## sub-IO015J: one recording released as four files
-Zenodo 6532325 contains IO015J_s1_block1.mat to IO015J_s1_block4.mat. The four files have different md5 checksums
-(MATLAB v7.3/HDF5 containers), but their `eeg_data` arrays (1,200,001 samples x 257 channels, float64) are
-byte-identical (sha256 of the array bytes a543fbdf953e3abbbe12a918bad0f8e105b6f756724329f25484e358a8e39aa7), so the release holds one 10-min recording of this
-patient, not four. It is included once, converted from IO015J_s1_block1.mat, as `sub-IO015J_task-sleep_ieeg`.
-Versions of this deposit before 2026-10-17 listed the same recording four times as run-01 to run-04.
+Associated journal article: Weiss, S. A., Sheybani, L., Seenarine, N., Fried, I., Wu, C., Sharan, A., Engel, J. Jr, Sperling, M. R., Nir, Y., & Staba, R. J. (2022). Delta oscillation coupled propagating fast ripples precede epileptiform discharges in patients with focal epilepsy. *Neurobiology of Disease*, 175, 105928. https://doi.org/10.1016/j.nbd.2022.105928. Analysis scripts referenced by the author: https://github.com/shenweiss/publishedcode.
 
-## Conversion
-Values are written as BrainVision IEEE float32 in microvolts. The release stores float64 values that are not on the Nihon
-Kohden 16-bit grid, so the float32 cast is the only change (max relative error < 1e-6, checked by MNE read-back per file).
-IO015J and IO022J files are in volts in the release and were scaled to microvolts. The last row of the 6529724 files,
-labelled "EDF Annotations" (EDF+ annotation bytes cast to numbers), is not a signal and was dropped; no events are provided.
-Labels: "POL "/"EEG " prefixes and "-Ref" suffixes removed. Contacts are SEEG (group = electrode letters). ECG/EMG/EOG,
-scalp EEG (10-20 names without a same-named depth electrode), and Nihon Kohden auxiliary or default-labelled inputs
-(DC, SpO2, EtCO2, pulse, BP, E, C##/D## input numbers, numeric or empty labels) are typed accordingly (MISC with a
-description); channels that are flat in a file are marked bad. Contact coordinates are not part of this release
-(see the authors' separate record doi:10.5281/zenodo.6451900); electrodes.tsv lists contact names only.
+## Citation
 
-## sourcedata/zenodo/
-Zenodo record metadata of both records (`zenodo_6529724_record.json` and `zenodo_6532325_record.json`) and the MD5 verification table (`download_md5_verify.tsv`) listing all 49 public `.mat` source files (35 files from doi:10.5281/zenodo.6529724 and 14 files from doi:10.5281/zenodo.6532325). The 44 converted BIDS recordings (across 12 patients) correspond one-to-one to the public `.mat` recording blocks listed in each subject's `scans.tsv`, after deduplicating the four byte-identical `IO015J_s1_block1..4.mat` files (converted once from `IO015J_s1_block1.mat`) and using `IO015J_s1_chnames.mat` / `IO022J_s2_chnames.mat` solely for channel names.
+Shennan Weiss (2022). "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges" Zenodo, `https://doi.org/10.5281/zenodo.6529724` (https://zenodo.org/records/6529724) and `https://doi.org/10.5281/zenodo.6532325` (https://zenodo.org/records/6532325). Associated article: `https://doi.org/10.1016/j.nbd.2022.105928`.
 
-## Ethics
-Institutional review boards of Thomas Jefferson University and University of California, Los Angeles; informed consent at each clinical centre (Weiss et al. 2022, Methods).
+## Source inventory and participant scope
 
-## Citation and contact
+- **Participants (`12` of `12` patients in the two Zenodo records):** `sub-474` (`3` runs, UCLA), `sub-481` (`6` runs, UCLA), `sub-IO002J` (`3` runs, TJU), `sub-IO005J` (`5` runs, TJU), `sub-IO006J` (`6` runs, TJU), `sub-IO015J` (`1` recording, TJU), `sub-IO018J` (`4` runs, TJU), `sub-IO019J` (`2` runs, TJU), `sub-IO022J` (`3` runs, TJU), `sub-TJU4110` (`3` runs, TJU), `sub-TJU4145` (`6` runs, TJU), and `sub-TJU4163` (`2` runs, TJU) = **`44` BrainVision iEEG recordings (`7.3333` hours total)**. Of the `46` epilepsy patients analysed in Weiss et al. (2022), these `12` SEEG patients constitute the complete public waveform cohort distributed across Zenodo `6529724` and `6532325`.
+- **Exact mapping of all `49` public Zenodo `.mat` files (`sourcedata/zenodo/download_md5_verify.tsv`):**
+  - `doi:10.5281/zenodo.6529724` (`35` `.mat` files): all `35` `10-min` SEEG block `.mat` files were converted 1-to-1 into `35` BIDS runs (`source_file` column in `sub-*/sub-*_scans.tsv`).
+  - `doi:10.5281/zenodo.6532325` (`14` `.mat` files): `8` non-duplicate `10-min` SEEG block `.mat` files (`IO018Js_allmp1,2,4,5.mat`, `IO022J_s2_block2,3,5.mat`, `TJU4145_15.mat`) + `1` deduplicated recording from the `4` array-identical `IO015J_s1_block1..4.mat` files (`9` BIDS recordings), while `IO015J_s1_chnames.mat` and `IO022J_s2_chnames.mat` (`2` channel-label `.mat` files) supplied channel names. Native `.mat` containers (`> 650 MB` each) are omitted from the BIDS repository and verified by MD5 in `sourcedata/zenodo/download_md5_verify.tsv`.
+- **`sub-IO015J` deduplication:** Zenodo `6532325` contains `IO015J_s1_block1.mat` through `IO015J_s1_block4.mat` with distinct HDF5 container MD5s, but their `eeg_data` arrays (`1,200,001` samples x `257` channels, `float64`) have identical SHA-256 (`a543fbdf953e3abbbe12a918bad0f8e105b6f756724329f25484e358a8e39aa7`). It is therefore included once (`sub-IO015J_task-sleep_ieeg`, converted from `IO015J_s1_block1.mat`).
 
-Weiss, Shennan. "Interictal NREM-sleep stereo-EEG used in Weiss et al. 2022 (fast-ripple propagation)". https://zenodo.org/records/6529724. This deposit is a signal-identical BIDS conversion of that release.
+## Acquisition and conversion details
 
-## Licence and ethics status (2026-12-02)
+- **Acquisition (`2000.0 Hz`):** Each recording is an `~10-min` (`1,200,000`–`1,200,001` samples at `2000.0 Hz`) interictal NREM-sleep (`task-sleep`) SEEG block recorded with a Nihon Kohden `JE-120` system (`0.1–600 Hz` hardware filter, `60 Hz` line frequency; UCLA referenced to scalp `Fz`, TJU referenced to a white-matter contact). `run-NN` preserves the block number from the upstream `.mat` filename (`acq_time = n/a` in `*_scans.tsv`).
+- **Conversion (`code/d1k011_convert.py`):** Upstream `float64` arrays were written as BrainVision IEEE `float32` in microvolts (`µV`; max relative cast error `< 1e-6` verified by MNE read-back). `IO015J` and `IO022J` arrays stored in Volts upstream were scaled by `1e6` to `µV`. Non-signal `"EDF Annotations"` rows in `6529724` `.mat` files were dropped; `"POL "`/`"EEG "` prefixes and `"-Ref"` suffixes were stripped from contact names; depth SEEG contacts, scalp EEG, ECG/EMG/EOG, and auxiliary `MISC` channels are typed in `*_channels.tsv` (flat channels marked `bad`). Electrode coordinates are not included in `6529724`/`6532325` (`*_electrodes.tsv` lists contact labels with `n/a` coordinates).
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the upstream Zenodo records doi:10.5281/zenodo.6529724 and doi:10.5281/zenodo.6532325).
-- Ethics approvals recorded in dataset_description.json: Institutional review boards of Thomas Jefferson University and University of California, Los Angeles; informed consent at each clinical centre (Weiss et al. 2022, Methods).
+## Licence and ethics status (2026-12-06)
 
-## At a glance
-
-- 12 participant(s); task(s): sleep (conversion is signal-identical; details in Conversion above).
+- **Licence recorded for this deposit:** `CC-BY-4.0` (matching Zenodo `doi:10.5281/zenodo.6529724` and `doi:10.5281/zenodo.6532325`; see `LICENSE`).
+- **Ethics approvals recorded in `dataset_description.json`:** `"All data were acquired with approval from the local institutional review board (IRB) at Thomas Jefferson University (TJU) and University of California, Los Angeles (UCLA)."` (verbatim from Materials and Methods of Weiss et al., 2022, `https://doi.org/10.1016/j.nbd.2022.105928`).

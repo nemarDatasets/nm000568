@@ -1,20 +1,20 @@
 {
-  "Name": "Interictal NREM-sleep stereo-EEG used in Weiss et al. 2022 (fast-ripple propagation)",
+  "Name": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Weiss, Shennan"
+    "Shennan Weiss"
   ],
-  "HowToAcknowledge": "Cite the Zenodo records doi:10.5281/zenodo.6529724 and doi:10.5281/zenodo.6532325 (Weiss, Shennan) and Weiss et al., Neurobiology of Disease 2022;175:105928 (doi:10.1016/j.nbd.2022.105928).",
+  "HowToAcknowledge": "Please cite both Zenodo data releases by Shennan Weiss (https://doi.org/10.5281/zenodo.6529724 and https://doi.org/10.5281/zenodo.6532325) and Weiss et al., Neurobiology of Disease 2022;175:105928 (https://doi.org/10.1016/j.nbd.2022.105928).",
   "ReferencesAndLinks": [
-    "https://doi.org/10.5281/zenodo.6529724",
-    "https://doi.org/10.5281/zenodo.6532325",
+    "https://zenodo.org/records/6529724",
+    "https://zenodo.org/records/6532325",
     "https://doi.org/10.1016/j.nbd.2022.105928",
     "https://github.com/shenweiss/publishedcode"
   ],
   "EthicsApprovals": [
-    "Institutional review boards of Thomas Jefferson University and University of California, Los Angeles; informed consent at each clinical centre (Weiss et al. 2022, Methods)."
+    "All data were acquired with approval from the local institutional review board (IRB) at Thomas Jefferson University (TJU) and University of California, Los Angeles (UCLA)."
   ],
   "SourceDatasets": [
     {
@@ -40,5 +40,5 @@
     "NREM sleep",
     "interictal"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
