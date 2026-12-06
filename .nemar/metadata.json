@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
-  "description": "Interictal NREM-sleep stereo-EEG (SEEG) recordings from 12 patients with focal epilepsy, acquired at Thomas Jefferson University and UCLA. The data are used to study delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. This BIDS-iEEG conversion covers 44 recordings (about 7.3 hours) originally released in two Zenodo records.",
-  "methods_description": "Each recording is a ~10-minute interictal NREM-sleep SEEG block sampled at 2000 Hz on a Nihon Kohden JE-120 system with a 0.1-600 Hz hardware filter. UCLA recordings were referenced to scalp Fz and TJU recordings to a white-matter contact. The original MAT files were converted to BrainVision IEEE float32 in microvolts.",
+  "description": "Stereo-EEG (SEEG) recordings from 12 patients with focal epilepsy, acquired at UCLA and Thomas Jefferson University during interictal NREM sleep. The dataset supports analysis of delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. It is a BIDS-iEEG conversion of two Zenodo releases, comprising 44 ten-minute recordings (about 7.3 hours) sampled at 2000 Hz.",
+  "methods_description": "Interictal NREM-sleep SEEG blocks of about 10 minutes were recorded at 2000 Hz with a Nihon Kohden JE-120 system (0.1-600 Hz hardware filter). UCLA recordings were referenced to scalp Fz and TJU recordings to a white-matter contact. Source MAT files were converted to BrainVision IEEE float32 in microvolts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -13,6 +13,9 @@
   "keywords": [
     {
       "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
     },
     {
       "term": "Epilepsy",
@@ -29,24 +32,7 @@
       "term": "NREM sleep"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Stereoelectroencephalography",
-      "subject_scheme": "MeSH"
-    },
-    {
       "term": "interictal"
-    },
-    {
-      "term": "intracranial EEG"
     }
   ],
   "related_identifiers": [
@@ -94,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c5929696b4e665599a8ec495a4fb0d27783de29c221102d6a53d354a58281ee0"
+  "source_hash": "034fc80374b75afa3a432784926356932c677410de9282af010655e754c8ce65"
 }
