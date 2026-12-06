@@ -8,8 +8,8 @@
   ],
   "HowToAcknowledge": "Please cite both Zenodo data releases by Shennan Weiss (https://doi.org/10.5281/zenodo.6529724 and https://doi.org/10.5281/zenodo.6532325) and Weiss et al., Neurobiology of Disease 2022;175:105928 (https://doi.org/10.1016/j.nbd.2022.105928).",
   "ReferencesAndLinks": [
-    "https://zenodo.org/records/6529724",
-    "https://zenodo.org/records/6532325",
+    "https://doi.org/10.5281/zenodo.6529724",
+    "https://doi.org/10.5281/zenodo.6532325",
     "https://doi.org/10.1016/j.nbd.2022.105928",
     "https://github.com/shenweiss/publishedcode"
   ],
@@ -19,11 +19,11 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.6529724",
-      "URL": "https://zenodo.org/records/6529724"
+      "URL": "https://doi.org/10.5281/zenodo.6529724"
     },
     {
       "DOI": "10.5281/zenodo.6532325",
-      "URL": "https://zenodo.org/records/6532325"
+      "URL": "https://doi.org/10.5281/zenodo.6532325"
     }
   ],
   "GeneratedBy": [
@@ -40,5 +40,5 @@
     "NREM sleep",
     "interictal"
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

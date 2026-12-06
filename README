@@ -2,13 +2,13 @@
 
 ## Overview
 
-BIDS-iEEG (`BIDS 1.10.0`, `DatasetType: raw`, BrainVision IEEE float32) conversion of the interictal NREM-sleep stereo-EEG (SEEG) recordings released on Zenodo by Shennan Weiss under "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges" (`doi:10.5281/zenodo.6529724`, https://zenodo.org/records/6529724, and Part II `doi:10.5281/zenodo.6532325`, https://zenodo.org/records/6532325; both `CC-BY-4.0`).
+BIDS-iEEG (`BIDS 1.10.0`, `DatasetType: raw`, BrainVision IEEE float32) conversion of the interictal NREM-sleep stereo-EEG (SEEG) recordings released on Zenodo by Shennan Weiss under "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges" (`https://doi.org/10.5281/zenodo.6529724` and Part II `https://doi.org/10.5281/zenodo.6532325`; both `CC-BY-4.0`).
 
 Associated journal article: Weiss, S. A., Sheybani, L., Seenarine, N., Fried, I., Wu, C., Sharan, A., Engel, J. Jr, Sperling, M. R., Nir, Y., & Staba, R. J. (2022). Delta oscillation coupled propagating fast ripples precede epileptiform discharges in patients with focal epilepsy. *Neurobiology of Disease*, 175, 105928. https://doi.org/10.1016/j.nbd.2022.105928. Analysis scripts referenced by the author: https://github.com/shenweiss/publishedcode.
 
 ## Citation
 
-Shennan Weiss (2022). "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges" Zenodo, `https://doi.org/10.5281/zenodo.6529724` (https://zenodo.org/records/6529724) and `https://doi.org/10.5281/zenodo.6532325` (https://zenodo.org/records/6532325). Associated article: `https://doi.org/10.1016/j.nbd.2022.105928`.
+Shennan Weiss (2022). "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges" Zenodo, `https://doi.org/10.5281/zenodo.6529724` and `https://doi.org/10.5281/zenodo.6532325`. Associated article: `https://doi.org/10.1016/j.nbd.2022.105928`.
 
 ## Source inventory and participant scope
 

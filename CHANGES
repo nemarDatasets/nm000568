@@ -1,3 +1,7 @@
+1.0.4 2026-12-06
+  - Standardized SourceDatasets and ReferencesAndLinks URLs to canonical DOI URLs (https://doi.org/10.5281/zenodo.6529724 and https://doi.org/10.5281/zenodo.6532325) for DataCite license verification.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-06
   - Set dataset_description.json Name and README title to the exact Zenodo source title 'Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges' across both source records (doi:10.5281/zenodo.6529724 and doi:10.5281/zenodo.6532325).
   - Updated EthicsApprovals to the character-exact TJU and UCLA IRB approval statement from Weiss et al. (2022, doi:10.1016/j.nbd.2022.105928), added LICENSE (CC-BY-4.0), normalized Authors to 'Shennan Weiss', and removed workspace paths from code/ notes.
