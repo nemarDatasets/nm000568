@@ -1,3 +1,7 @@
+1.0.5 2026-12-06
+  - Renamed sourcedata/zenodo/download_md5_verify.tsv to sourcedata/zenodo/download_size_verify.tsv with explicit column headers and updated README to state byte-size verification against the Zenodo records across all 49 .mat files (47 signal-block .mat files of 678 MB - 2.52 GB plus 2 channel-label .mat files of 1,183 B and 3,024 B).
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-12-06
   - Standardized SourceDatasets and ReferencesAndLinks URLs to canonical DOI URLs (https://doi.org/10.5281/zenodo.6529724 and https://doi.org/10.5281/zenodo.6532325) for DataCite license verification.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
