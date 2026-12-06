@@ -2,21 +2,23 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
-  "description": "Stereo-EEG recordings of interictal NREM sleep from 12 patients with focal epilepsy, sampled at 2 kHz and organized into 44 ten-minute blocks. The data are a signal-identical BIDS conversion of the Zenodo release accompanying Weiss et al. 2022, which examined delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. Blocks were selected for large-amplitude delta slow waves during the first or second night after electrode implantation.",
-  "methods_description": "Recordings were made with a Nihon Kohden JE-120 system (0.1-600 Hz bandwidth, 2000 Hz sampling). UCLA recordings were referenced to a scalp electrode at Fz and TJU recordings to a white-matter contact. Source MATLAB files were converted to BrainVision float32 in microvolts, with EDF annotation rows dropped.",
+  "description": "This dataset provides interictal NREM-sleep stereo-EEG (SEEG) recordings from 12 patients with focal epilepsy, recorded at UCLA and Thomas Jefferson University. It supports investigation of delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. The data are a BIDS-iEEG conversion of two Zenodo releases, comprising 44 recordings of about 10 minutes each (roughly 7.3 hours in total).",
+  "methods_description": "Each recording is an approximately 10-minute interictal NREM-sleep SEEG block acquired at 2000 Hz with a Nihon Kohden JE-120 system (0.1-600 Hz hardware filter). UCLA recordings were referenced to scalp Fz and TJU recordings to a white-matter contact. The original MAT files were converted to BrainVision IEEE float32 in microvolts, with non-signal annotation rows removed and channels typed in channels.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Weiss, Shennan": {}
+    "Weiss, Shennan": {},
+    "Shennan Weiss": {}
   },
   "keywords": [
     {
       "term": "stereo-EEG"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "epilepsy"
     },
     {
       "term": "fast ripples"
@@ -56,11 +58,6 @@
       "identifier": "https://nemar.org/dataset/nm000568",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.6451900",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -81,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "abf54e52aa02137bfd1c4d22ec88820a3365480ca1dcb9008593cc9752973e96"
+  "source_hash": "a23ed289e440b97441c0e4e23709643651aa4c427c06aed12d43159a8c5d54d9"
 }
