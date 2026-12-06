@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
-  "description": "This dataset provides interictal NREM-sleep stereo-EEG (SEEG) recordings from 12 patients with focal epilepsy, recorded at UCLA and Thomas Jefferson University. It supports investigation of delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. The data are a BIDS-iEEG conversion of two Zenodo releases, comprising 44 recordings of about 10 minutes each (roughly 7.3 hours in total).",
-  "methods_description": "Each recording is an approximately 10-minute interictal NREM-sleep SEEG block acquired at 2000 Hz with a Nihon Kohden JE-120 system (0.1-600 Hz hardware filter). UCLA recordings were referenced to scalp Fz and TJU recordings to a white-matter contact. The original MAT files were converted to BrainVision IEEE float32 in microvolts, with non-signal annotation rows removed and channels typed in channels.tsv.",
+  "description": "Interictal NREM-sleep stereo-EEG (SEEG) recordings from 12 patients with focal epilepsy, acquired at Thomas Jefferson University and UCLA. The data are used to study delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. This BIDS-iEEG conversion covers 44 recordings (about 7.3 hours) originally released in two Zenodo records.",
+  "methods_description": "Each recording is a ~10-minute interictal NREM-sleep SEEG block sampled at 2000 Hz on a Nihon Kohden JE-120 system with a 0.1-600 Hz hardware filter. UCLA recordings were referenced to scalp Fz and TJU recordings to a white-matter contact. The original MAT files were converted to BrainVision IEEE float32 in microvolts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,10 +15,9 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "epilepsy"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
       "term": "fast ripples"
@@ -30,7 +29,24 @@
       "term": "NREM sleep"
     },
     {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Stereoelectroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
       "term": "interictal"
+    },
+    {
+      "term": "intracranial EEG"
     }
   ],
   "related_identifiers": [
@@ -78,5 +94,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a23ed289e440b97441c0e4e23709643651aa4c427c06aed12d43159a8c5d54d9"
+  "source_hash": "c5929696b4e665599a8ec495a4fb0d27783de29c221102d6a53d354a58281ee0"
 }
