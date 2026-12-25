@@ -1,5 +1,7 @@
 # Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Overview
 
 BIDS-iEEG (`BIDS 1.10.0`, `DatasetType: raw`, BrainVision IEEE float32) conversion of the interictal NREM-sleep stereo-EEG (SEEG) recordings released on Zenodo by Shennan Weiss under "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges" (`https://doi.org/10.5281/zenodo.6529724` and Part II `https://doi.org/10.5281/zenodo.6532325`; both `CC-BY-4.0`).
