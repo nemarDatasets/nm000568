@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
-  "description": "Stereo-EEG (SEEG) recordings from 12 patients with focal epilepsy, acquired at UCLA and Thomas Jefferson University during interictal NREM sleep. The dataset supports analysis of delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. It is a BIDS-iEEG conversion of two Zenodo releases, comprising 44 ten-minute recordings (about 7.3 hours) sampled at 2000 Hz.",
-  "methods_description": "Interictal NREM-sleep SEEG blocks of about 10 minutes were recorded at 2000 Hz with a Nihon Kohden JE-120 system (0.1-600 Hz hardware filter). UCLA recordings were referenced to scalp Fz and TJU recordings to a white-matter contact. Source MAT files were converted to BrainVision IEEE float32 in microvolts.",
+  "description": "Interictal NREM-sleep stereo-EEG (SEEG) recordings from 12 patients with focal epilepsy, recorded at Thomas Jefferson University and UCLA. The data support analysis of delta oscillation coupled propagating fast ripples that precede epileptiform discharges. The recordings are converted to BIDS-iEEG in BrainVision format, from two Zenodo releases by Shennan Weiss.",
+  "methods_description": "About 10-minute interictal NREM-sleep SEEG blocks were recorded at 2000 Hz with a Nihon Kohden JE-120 system (0.1-600 Hz hardware filter). UCLA recordings were referenced to scalp Fz and TJU recordings to a white-matter contact. The original MAT arrays were converted to BrainVision IEEE float32 in microvolts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "034fc80374b75afa3a432784926356932c677410de9282af010655e754c8ce65"
+  "source_hash": "2f3c97451536e2124dec7394ab4d6306050be0bfe9789d1c4b09b5084f4afb16"
 }
