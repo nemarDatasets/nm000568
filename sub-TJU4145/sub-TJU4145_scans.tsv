@@ -1,7 +1,7 @@
-filename	acq_time	source_file
-ieeg/sub-TJU4145_task-sleep_run-11_ieeg.vhdr	n/a	6529724/TJU4145_11.mat
-ieeg/sub-TJU4145_task-sleep_run-12_ieeg.vhdr	n/a	6529724/TJU4145_12.mat
-ieeg/sub-TJU4145_task-sleep_run-13_ieeg.vhdr	n/a	6529724/TJU4145_13.mat
-ieeg/sub-TJU4145_task-sleep_run-14_ieeg.vhdr	n/a	6529724/TJU4145_14.mat
-ieeg/sub-TJU4145_task-sleep_run-15_ieeg.vhdr	n/a	6532325/TJU4145_15.mat
-ieeg/sub-TJU4145_task-sleep_run-16_ieeg.vhdr	n/a	6529724/TJU4145_16.mat
+filename	acq_time
+ieeg/sub-TJU4145_task-sleep_run-11_ieeg.vhdr	n/a
+ieeg/sub-TJU4145_task-sleep_run-12_ieeg.vhdr	n/a
+ieeg/sub-TJU4145_task-sleep_run-13_ieeg.vhdr	n/a
+ieeg/sub-TJU4145_task-sleep_run-14_ieeg.vhdr	n/a
+ieeg/sub-TJU4145_task-sleep_run-15_ieeg.vhdr	n/a
+ieeg/sub-TJU4145_task-sleep_run-16_ieeg.vhdr	n/a

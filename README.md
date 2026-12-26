@@ -1,0 +1,31 @@
+# Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges
+
+This raw BIDS-iEEG dataset contains 44 BrainVision recordings from 12 participants with focal epilepsy. These are the interictal NREM sleep blocks released for figure generation, a subset of the 46 patients studied by Weiss et al. (2022). Together the blocks span 7.33334 hours.
+
+## Source
+
+Shennan Weiss released both parts on Zenodo under CC-BY-4.0 (see LICENSE). Please cite both records and the article.
+
+- Part I, v1, https://doi.org/10.5281/zenodo.6529724
+- Part II, v1, https://doi.org/10.5281/zenodo.6532325
+- Weiss et al. (2022), *Neurobiology of Disease* 175, 105928. https://doi.org/10.1016/j.nbd.2022.105928
+
+## File selection
+
+All 35 MATLAB files in Part I contributed one recording each. Of the 14 files in Part II, 12 contain signals. The conversion used every signal file except `IO015J_s1_block2.mat`, `IO015J_s1_block3.mat` and `IO015J_s1_block4.mat`. Their signal arrays duplicate `IO015J_s1_block1.mat`, which is included once. This leaves nine distinct recordings from Part II. The two other files, `IO015J_s1_chnames.mat` and `IO022J_s2_chnames.mat`, supplied or confirmed channel labels.
+
+The native MATLAB files, electrode coordinates and the authors' separate analysis database are outside this release. The electrode tables use n/a for unavailable coordinates. The scans tables list the BIDS headers without acquisition times or source filenames.
+
+## Acquisition and conversion
+
+`task-sleep` denotes an approximately ten-minute block of interictal NREM sleep. Where present, `run-NN` preserves the block number in the source filename. The study used Nihon Kohden JE-120 systems (0.1–600 Hz bandwidth). UCLA used a scalp electrode at Fz as the reference and Thomas Jefferson University used a white-matter contact. Site assignments in participants.tsv and the corresponding references in the sidecars follow the conversion's interpretation of the source naming convention.
+
+Acquisition and output sampling rates are both 2000 Hz. The converter in `code/d1k011_convert.py` used the peak absolute value of each MATLAB array to infer scaling. It multiplied values by one million when the peak was below one and otherwise retained the numerical scale. It wrote float32 BrainVision data with microvolt units and omitted rows labelled EDF Annotations. The marker files contain no event entries.
+
+Across recordings the channel totals are 80, 110, 161, 167, 186, 191, 192, 193, 219, 257 and 263. These counts include SEEG and any scalp EEG, ECG, EMG, EOG, trigger and miscellaneous channels. Each channels table gives the types and marks flat channels as bad.
+
+## Ethics
+
+Weiss et al. (2022), Materials and methods, report the following approval.
+
+> All data were acquired with approval from the local institutional review board (IRB) at Thomas Jefferson University (TJU) and University of California, Los Angeles (UCLA).

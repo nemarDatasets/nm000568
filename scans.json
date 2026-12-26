@@ -1,8 +1,5 @@
 {
   "acq_time": {
-    "Description": "not released (n/a)"
-  },
-  "source_file": {
-    "Description": "Zenodo record / file name of the source .mat"
+    "Description": "Acquisition time is omitted (n/a)."
   }
 }

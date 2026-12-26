@@ -1,5 +1,5 @@
-filename	acq_time	source_file
-ieeg/sub-IO018J_task-sleep_run-01_ieeg.vhdr	n/a	6532325/IO018Js_allmp1.mat
-ieeg/sub-IO018J_task-sleep_run-02_ieeg.vhdr	n/a	6532325/IO018Js_allmp2.mat
-ieeg/sub-IO018J_task-sleep_run-04_ieeg.vhdr	n/a	6532325/IO018Js_allmp4.mat
-ieeg/sub-IO018J_task-sleep_run-05_ieeg.vhdr	n/a	6532325/IO018Js_allmp5.mat
+filename	acq_time
+ieeg/sub-IO018J_task-sleep_run-01_ieeg.vhdr	n/a
+ieeg/sub-IO018J_task-sleep_run-02_ieeg.vhdr	n/a
+ieeg/sub-IO018J_task-sleep_run-04_ieeg.vhdr	n/a
+ieeg/sub-IO018J_task-sleep_run-05_ieeg.vhdr	n/a

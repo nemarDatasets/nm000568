@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "patient code as used in the release file names"
+    "Description": "Unique BIDS participant label."
   },
   "site": {
     "Description": "recording centre, inferred from the code scheme (3-digit UCLA patient numbers; IO###J / TJU#### Thomas Jefferson University codes). The paper pools 19 UCLA and 27 TJU patients.",
@@ -10,6 +10,6 @@
     }
   },
   "n_blocks": {
-    "Description": "number of distinct 10-min recording blocks of this patient in the release (sub-IO015J: the four released block files hold one identical recording, see README)"
+    "Description": "Number of distinct sleep blocks in this release after consolidating duplicate arrays."
   }
 }

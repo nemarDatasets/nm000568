@@ -1,7 +1,7 @@
-filename	acq_time	source_file
-ieeg/sub-IO006J_task-sleep_run-11_ieeg.vhdr	n/a	6529724/IO006J_sleep_11.mat
-ieeg/sub-IO006J_task-sleep_run-12_ieeg.vhdr	n/a	6529724/IO006J_sleep_12.mat
-ieeg/sub-IO006J_task-sleep_run-13_ieeg.vhdr	n/a	6529724/IO006J_sleep_13.mat
-ieeg/sub-IO006J_task-sleep_run-14_ieeg.vhdr	n/a	6529724/IO006J_sleep_14.mat
-ieeg/sub-IO006J_task-sleep_run-15_ieeg.vhdr	n/a	6529724/IO006J_sleep_15.mat
-ieeg/sub-IO006J_task-sleep_run-16_ieeg.vhdr	n/a	6529724/IO006J_sleep_16.mat
+filename	acq_time
+ieeg/sub-IO006J_task-sleep_run-11_ieeg.vhdr	n/a
+ieeg/sub-IO006J_task-sleep_run-12_ieeg.vhdr	n/a
+ieeg/sub-IO006J_task-sleep_run-13_ieeg.vhdr	n/a
+ieeg/sub-IO006J_task-sleep_run-14_ieeg.vhdr	n/a
+ieeg/sub-IO006J_task-sleep_run-15_ieeg.vhdr	n/a
+ieeg/sub-IO006J_task-sleep_run-16_ieeg.vhdr	n/a
