@@ -1,0 +1,11 @@
+{
+  "licence": "CC-BY-4.0",
+  "n_recordings": 44,
+  "hours": 7.333338749999999,
+  "roundtrip_all_ok": true,
+  "source_records": [
+    "10.5281/zenodo.6529724",
+    "10.5281/zenodo.6532325"
+  ],
+  "scope": "Aggregate conversion results after duplicate consolidation. Round-trip checks refer to the original converter read-back."
+}
