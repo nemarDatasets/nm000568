@@ -1,4 +1,4 @@
-"""o5c lane B (figshare + zenodo) shared helpers, run inside Voyager Jobs. Builds on b3w3_common / b2zen_common.
+"""o5c lane B (figshare + zenodo) shared helpers, for batch conversion. Builds on b3w3_common / b2zen_common.
 EDF header + annotation parsing (byte level, no decoding of signal data), verbatim copies with sha256, EDF header scrub
 (patient/recording identification fields + day -> 01) that leaves every data record byte-identical, channels.tsv writer,
 electrodes n/a writer, dataset_description / README helpers, report writer."""

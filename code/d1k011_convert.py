@@ -1,7 +1,7 @@
 """d1k-011: Weiss et al. 2022 raw SEEG (Zenodo 6529724 + 6532325, CC-BY-4.0) -> iEEG-BIDS (BrainVision float32).
 Paper: Weiss SA, Sheybani L, Seenarine N, et al. Delta oscillation coupled propagating fast ripples precede epileptiform
 discharges in patients with focal epilepsy. Neurobiol Dis 2022;175:105928. doi:10.1016/j.nbd.2022.105928 (PMC12323987).
-Run INSIDE a Voyager Job:  python d1k011_convert.py convert [nproc] ; python d1k011_convert.py finalize
+Run in the conversion workspace:  python d1k011_convert.py convert [nproc] ; python d1k011_convert.py finalize
 Probe facts (probe.json / probe2.json, 2026-10-16): 47 signal .mat (MAT v5 except IO015J blocks = v7.3/HDF5), each one
 10-min block at 2 kHz (1,200,000-1,200,001 samples); values float64, NOT on the Nihon Kohden int16 grid -> float32 output.
 6529724 files carry an 'EDF Annotations' last row (TAL bytes cast to numbers) -> dropped. IO015J/IO022J are in volts

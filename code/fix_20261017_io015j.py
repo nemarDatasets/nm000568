@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""FIX-568 (2026-10-17), INSIDE a Voyager Job. nm000568 (d1k-011, Weiss 2022): Zenodo 6532325 IO015J_s1_block1..4.mat
+"""FIX-568 (2026-10-17), duplicate correction (d1k-011, Weiss 2022): Zenodo 6532325 IO015J_s1_block1..4.mat
 are four files (different md5) whose eeg_data arrays are byte-identical (fix568_probe.py -> fix1017/probe.json verdict
 ONE_RECORDING_4_COPIES). The deposit held that one recording four times as sub-IO015J_task-sleep_run-01..04.
 After the shell step (git rm run-02..04, git mv run-01 -> sub-IO015J_task-sleep_*), this script:

@@ -1,4 +1,5 @@
 1.0.6	2026-12-26
+  - Documented the BIDS directory layout and removed cluster-specific instructions from the Python scripts.
   - Clarified selection from both Zenodo releases, duplicate blocks, scaling and site references. Removed source filenames from scans tables and refreshed participant and conversion documentation.
   - Retained aggregate conversion results and replaced unlocked file pointers with git-annex links to the same objects. Added a NeuralReport quality report in regular Git. Recording data and BrainVision headers are unchanged.
 

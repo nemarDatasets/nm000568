@@ -16,6 +16,10 @@ All 35 MATLAB files in Part I contributed one recording each. Of the 14 files in
 
 The native MATLAB files, electrode coordinates and the authors' separate analysis database are outside this release. The electrode tables use n/a for unavailable coordinates. The scans tables list the BIDS headers without acquisition times or source filenames.
 
+## File layout
+
+Each participant directory contains a scans table and an ieeg directory. Each BrainVision recording has a .vhdr header, .eeg data file and .vmrk marker file alongside a JSON sidecar and a channels table. The quality report is in `derivatives/neuralreport/report.html`.
+
 ## Acquisition and conversion
 
 `task-sleep` denotes an approximately ten-minute block of interictal NREM sleep. Where present, `run-NN` preserves the block number in the source filename. The study used Nihon Kohden JE-120 systems (0.1–600 Hz bandwidth). UCLA used a scalp electrode at Fz as the reference and Thomas Jefferson University used a white-matter contact. Site assignments in participants.tsv and the corresponding references in the sidecars follow the conversion's interpretation of the source naming convention.
