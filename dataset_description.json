@@ -31,7 +31,7 @@
   "GeneratedBy": [
     {
       "Name": "d1k011_convert.py",
-      "Description": "MAT (v5 / v7.3) -> BrainVision IEEE float32 in microvolts; 'EDF Annotations' rows dropped. Code in code/."
+      "Description": "Converted MATLAB signal blocks to BrainVision float32 in microvolts and omitted EDF Annotations rows. A subsequent correction consolidated four copies of one block into one recording."
     }
   ],
   "Keywords": [
@@ -42,5 +42,5 @@
     "NREM sleep",
     "interictal"
   ],
-  "Version": "1.0.6"
+  "Version": "1.0.7"
 }

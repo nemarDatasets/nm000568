@@ -20,6 +20,8 @@ The native MATLAB files, electrode coordinates and the authors' separate analysi
 
 Each participant directory contains a scans table and an ieeg directory. Each BrainVision recording has a .vhdr header, .eeg data file and .vmrk marker file alongside a JSON sidecar and a channels table. The quality report is in `derivatives/neuralreport/report.html`.
 
+The 44 recordings have 44 headers and 44 marker files. Earlier revisions contained four additional headers and four additional marker files for the repeated block. After consolidation, a single header and marker file with updated filenames point to the retained signal. Counting distinct headers and marker files across these revisions gives 96 files, compared with 88 in this release.
+
 ## Acquisition and conversion
 
 `task-sleep` denotes an approximately ten-minute block of interictal NREM sleep. Where present, `run-NN` preserves the block number in the source filename. The study used Nihon Kohden JE-120 systems (0.1–600 Hz bandwidth). UCLA used a scalp electrode at Fz as the reference and Thomas Jefferson University used a white-matter contact. Site assignments in participants.tsv and the corresponding references in the sidecars follow the conversion's interpretation of the source naming convention.
@@ -30,6 +32,6 @@ Across recordings the channel totals are 80, 110, 161, 167, 186, 191, 192, 193, 
 
 ## Ethics
 
-Weiss et al. (2022), Materials and methods, report the following approval.
+Weiss et al. (2022) describe approval and consent in [Materials and methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC12323987/).
 
-> All data were acquired with approval from the local institutional review board (IRB) at Thomas Jefferson University (TJU) and University of California, Los Angeles (UCLA).
+> All data were acquired with approval from the local institutional review board (IRB) at Thomas Jefferson University (TJU) and University of California, Los Angeles (UCLA). Informed consent was given at each clinical center.

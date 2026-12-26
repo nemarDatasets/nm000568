@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+  - Explained the header and marker counts before and after duplicate consolidation. Linked the full methods and quoted the consent statement. Clarified the conversion history in dataset_description.json.
+
 1.0.6	2026-12-26
   - Documented the BIDS directory layout and removed cluster-specific instructions from the Python scripts.
   - Clarified selection from both Zenodo releases, duplicate blocks, scaling and site references. Removed source filenames from scans tables and refreshed participant and conversion documentation.
