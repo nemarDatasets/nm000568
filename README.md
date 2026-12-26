@@ -1,4 +1,4 @@
-# Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges
+# Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges: Intracranial EEG recordings from participants with focal epilepsy during interictal NREM sleep
 
 This raw BIDS-iEEG dataset contains 44 BrainVision recordings from 12 participants with focal epilepsy. These are the interictal NREM sleep blocks released for figure generation, a subset of the 46 patients studied by Weiss et al. (2022). Together the blocks span 7.33334 hours.
 
