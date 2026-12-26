@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
-  "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
-  "description": "Raw BIDS-iEEG dataset of 44 BrainVision stereo-EEG recordings from 12 participants with focal epilepsy, totaling about 7.3 hours of interictal NREM sleep. The blocks are the subset released for figure generation in a study of delta oscillation coupled propagating fast ripples that precede epileptiform discharges. Data were recorded at Thomas Jefferson University and UCLA and converted from MATLAB files to BIDS.",
-  "methods_description": "Approximately ten-minute blocks of interictal NREM sleep were recorded with Nihon Kohden JE-120 systems (0.1–600 Hz bandwidth) at 2000 Hz. UCLA used a scalp Fz reference and Thomas Jefferson University used a white-matter contact reference. MATLAB arrays were converted to float32 BrainVision files in microvolts, with scaling inferred from each array's peak absolute value.",
+  "pipeline_stage": "validated",
+  "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges: Intracranial EEG recordings from participants with focal epilepsy during interictal NREM sleep",
+  "description": "Raw BIDS-iEEG dataset of 44 BrainVision stereo-EEG recordings from 12 participants with focal epilepsy, covering about 7.3 hours of interictal NREM sleep. The recordings are the blocks released for figure generation, a subset of the 46 patients studied in the work on delta oscillation coupled propagating fast ripples that precede epileptiform discharges (Weiss et al., 2022). They were acquired at Thomas Jefferson University and UCLA and converted from MATLAB files to BIDS.",
+  "methods_description": "Recordings were acquired with Nihon Kohden JE-120 systems (0.1-600 Hz bandwidth) at 2000 Hz, in approximately ten-minute blocks of interictal NREM sleep. UCLA used a scalp Fz reference and Thomas Jefferson University used a white-matter contact reference. MATLAB arrays were converted to float32 BrainVision files in microvolts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -13,6 +13,9 @@
   "keywords": [
     {
       "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
     },
     {
       "term": "Epilepsy",
@@ -32,14 +35,10 @@
       "term": "interictal"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "delta oscillations"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "epileptiform discharges"
     }
   ],
   "related_identifiers": [
@@ -88,5 +87,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "dcf0678f97691a177b26a4f2a4ba703a5f08166ecd1f41c9ee88cf6e831bf2b0"
+  "source_hash": "b3a2614aa3205f23560eccc293392e66bb29662b45900ea1dc075e08bf535673"
 }
