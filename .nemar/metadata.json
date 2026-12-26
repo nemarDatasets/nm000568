@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
-  "description": "Interictal NREM-sleep stereo-EEG (SEEG) recordings from 12 patients with focal epilepsy, recorded at Thomas Jefferson University and UCLA. The data support analysis of delta oscillation coupled propagating fast ripples that precede epileptiform discharges. The recordings are converted to BIDS-iEEG in BrainVision format, from two Zenodo releases by Shennan Weiss.",
-  "methods_description": "About 10-minute interictal NREM-sleep SEEG blocks were recorded at 2000 Hz with a Nihon Kohden JE-120 system (0.1-600 Hz hardware filter). UCLA recordings were referenced to scalp Fz and TJU recordings to a white-matter contact. The original MAT arrays were converted to BrainVision IEEE float32 in microvolts.",
+  "description": "Interictal NREM-sleep stereo-EEG (SEEG) recordings from 12 patients with focal epilepsy, recorded at Thomas Jefferson University and UCLA, and converted to BIDS-iEEG in BrainVision format. The dataset supports analysis of delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. It comprises 44 recordings of about 10 minutes each, totalling roughly 7.3 hours, sampled at 2000 Hz.",
+  "methods_description": "SEEG was recorded with a Nihon Kohden JE-120 system at 2000 Hz (0.1–600 Hz hardware filter). UCLA recordings were referenced to scalp Fz and TJU recordings to a white-matter contact. Each recording is an interictal NREM-sleep block of about 10 minutes. Upstream MATLAB arrays were converted to BrainVision IEEE float32 in microvolts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -13,9 +13,6 @@
   "keywords": [
     {
       "term": "stereo-EEG"
-    },
-    {
-      "term": "intracranial EEG"
     },
     {
       "term": "Epilepsy",
@@ -33,6 +30,19 @@
     },
     {
       "term": "interictal"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     }
   ],
   "related_identifiers": [
@@ -80,5 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2f3c97451536e2124dec7394ab4d6306050be0bfe9789d1c4b09b5084f4afb16"
+  "source_hash": "832c23ea9c5cc601aa37ac6fb7ae31e5ef6024412108dce62a707bc644889fd9"
 }
