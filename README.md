@@ -1,6 +1,6 @@
-# Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges: Intracranial EEG recordings from participants with focal epilepsy during interictal NREM sleep
+# Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges
 
-This raw BIDS-iEEG dataset contains 44 BrainVision recordings from 12 participants with focal epilepsy. These are the interictal NREM sleep blocks released for figure generation, a subset of the 46 patients studied by Weiss et al. (2022). Together the blocks span 7.33334 hours.
+This raw BIDS-iEEG dataset contains 44 BrainVision recordings from 12 participants with focal epilepsy. These are the interictal NREM sleep blocks released for figure generation, a subset of the 46 patients studied by Weiss et al. (2022). Together the blocks span 7.33334 hours. Each recording contains one uninterrupted sequence of samples from a single source array. Runs are separate blocks and should not be concatenated as a continuous night.
 
 ## Source
 
@@ -20,7 +20,7 @@ The native MATLAB files, electrode coordinates and the authors' separate analysi
 
 Each participant directory contains a scans table and an ieeg directory. Each BrainVision recording has a .vhdr header, .eeg data file and .vmrk marker file alongside a JSON sidecar and a channels table. The quality report is in `derivatives/neuralreport/report.html`.
 
-The 44 recordings have 44 headers and 44 marker files. Earlier revisions contained four additional headers and four additional marker files for the repeated block. After consolidation, a single header and marker file with updated filenames point to the retained signal. Counting distinct headers and marker files across these revisions gives 96 files, compared with 88 in this release.
+The 44 recordings have 44 headers and 44 marker files. Git annex tracks the 44 signal files and 44 headers. The marker files and quality report are stored directly in Git. Earlier revisions contained four additional headers and four additional marker files for the repeated block. After consolidation, a single header and marker file with updated filenames point to the retained signal. Counting distinct headers and marker files across these revisions gives 96 files, compared with 88 in this release.
 
 ## Acquisition and conversion
 

@@ -1,5 +1,5 @@
 {
-  "Name": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges: Intracranial EEG recordings from participants with focal epilepsy during interictal NREM sleep",
+  "Name": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -42,5 +42,5 @@
     "NREM sleep",
     "interictal"
   ],
-  "Version": "1.0.7"
+  "Version": "1.0.8"
 }

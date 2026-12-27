@@ -1,3 +1,7 @@
+1.0.8	2026-12-27
+  - Restored the title shared by both Zenodo releases and clarified which BrainVision files are stored in Git annex.
+  - Described each single-block recording as continuous within its own file and removed the redundant epoch length. No signal, header or marker files changed.
+
 1.0.7	2026-12-26
   - Explained the header and marker counts before and after duplicate consolidation. Linked the full methods and quoted the consent statement. Clarified the conversion history in dataset_description.json.
 

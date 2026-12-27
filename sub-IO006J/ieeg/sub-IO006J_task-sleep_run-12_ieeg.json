@@ -5,7 +5,7 @@
   "SoftwareFilters": "n/a",
   "iEEGReference": "electrode contact positioned in white matter, TJU (Weiss et al. 2022, Methods)",
   "RecordingDuration": 600.0005,
-  "RecordingType": "epoched",
+  "RecordingType": "continuous",
   "Manufacturer": "Nihon Kohden",
   "ECOGChannelCount": 0,
   "SEEGChannelCount": 158,
@@ -26,6 +26,5 @@
   },
   "TaskDescription": "Interictal iEEG during NREM sleep: one 10-min block selected from the first or second night after implantation (Weiss et al. 2022, Methods). No task.",
   "InstitutionName": "Thomas Jefferson University",
-  "EpochLength": 600.0005,
   "ElectricalStimulation": false
 }
