@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
-  "description": "This raw BIDS-iEEG dataset contains 44 BrainVision stereo-EEG recordings of interictal NREM sleep from 12 participants with focal epilepsy, totalling about 7.3 hours. The blocks were released for figure generation and are a subset of the 46 patients studied by Weiss et al. (2022) on delta oscillation coupled propagating fast ripples that precede epileptiform discharges. Data were recorded at two clinical centers (TJU and UCLA) at 2000 Hz.",
-  "methods_description": "Recordings were acquired with Nihon Kohden JE-120 systems (0.1–600 Hz bandwidth) at 2000 Hz. UCLA used a scalp Fz reference and Thomas Jefferson University used a white-matter contact reference. Each recording is an approximately ten-minute interictal NREM sleep block. MATLAB signal arrays were converted to float32 BrainVision format in microvolts.",
+  "description": "This BIDS-iEEG dataset contains 44 BrainVision stereo-EEG recordings of interictal NREM sleep from 12 participants with focal epilepsy. It is a subset of the 46-patient cohort studied by Weiss et al. (2022), comprising the blocks the author released on Zenodo for figure generation on delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. The recordings come from UCLA and Thomas Jefferson University. Each is an approximately ten-minute block, and together they span about 7.33 hours.",
+  "methods_description": "Interictal NREM sleep blocks of about ten minutes were recorded with Nihon Kohden JE-120 systems (0.1–600 Hz bandwidth, 2000 Hz sampling). UCLA used a scalp Fz reference and Thomas Jefferson University used a white-matter contact reference. MATLAB signal arrays were converted to float32 BrainVision format in microvolts, with scaling inferred from the peak absolute value of each array.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,9 +15,18 @@
       "term": "stereo-EEG"
     },
     {
+      "term": "intracranial EEG"
+    },
+    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "focal epilepsy"
+    },
+    {
+      "term": "sleep"
     },
     {
       "term": "fast ripples"
@@ -30,6 +39,12 @@
     },
     {
       "term": "interictal"
+    },
+    {
+      "term": "delta oscillations"
+    },
+    {
+      "term": "epileptiform discharges"
     }
   ],
   "related_identifiers": [
@@ -46,7 +61,7 @@
     {
       "identifier": "10.1016/j.nbd.2022.105928",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000568",
@@ -78,5 +93,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "038a7add9318b67e5d2836bb27e829073ce7cc66b8973edd50eead8385d5165c"
+  "source_hash": "629c400bd1d055fb0065086eb54baf11faa34bb5af778fe6ca18d20ada8fa059"
 }
