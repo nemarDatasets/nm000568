@@ -20,7 +20,9 @@ The native MATLAB files, electrode coordinates and the authors' separate analysi
 
 Each participant directory contains a scans table and an ieeg directory. Each BrainVision recording has a .vhdr header, .eeg data file and .vmrk marker file alongside a JSON sidecar and a channels table. The quality report is in `derivatives/neuralreport/report.html`.
 
-The 44 recordings have 44 headers and 44 marker files. Git annex tracks the 44 signal files and 44 headers. The marker files and quality report are stored directly in Git. Earlier revisions contained four additional headers and four additional marker files for the repeated block. After consolidation, a single header and marker file with updated filenames point to the retained signal. Counting distinct headers and marker files across these revisions gives 96 files, compared with 88 in this release.
+The 44 recordings have 44 headers and 44 marker files. Git annex tracks the 44 signal files and 44 headers. The marker files and quality report are stored directly in Git.
+
+`derivatives/superseded_headers/` keeps four de-identified BrainVision headers and their four marker files from an earlier revision, when the block in `IO015J_s1_block1.mat` to `block4.mat` was written four times as runs 01 to 04. They are provenance records, not recordings: the signal files they name are not part of this release, because the single retained copy is `sub-IO015J_task-sleep_ieeg.eeg`. Do not count or load them as additional data. This release therefore contains 48 header files (44 current, 4 superseded) and 48 marker files.
 
 ## Acquisition and conversion
 

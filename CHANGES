@@ -1,3 +1,6 @@
+1.0.9	2026-12-29
+  - Listed the four superseded BrainVision headers (and their markers) of the consolidated duplicate block under derivatives/superseded_headers/, so every uploaded header object is referenced by the dataset. No recording changed.
+
 1.0.8	2026-12-27
   - Restored the title shared by both Zenodo releases and clarified which BrainVision files are stored in Git annex.
   - Described each single-block recording as continuous within its own file and removed the redundant epoch length. No signal, header or marker files changed.
