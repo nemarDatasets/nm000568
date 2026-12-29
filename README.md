@@ -22,7 +22,7 @@ Each participant directory contains a scans table and an ieeg directory. Each Br
 
 The 44 recordings have 44 headers and 44 marker files. Git annex tracks the 44 signal files and 44 headers. The marker files and quality report are stored directly in Git.
 
-`derivatives/superseded_headers/` keeps four de-identified BrainVision headers and their four marker files from an earlier revision, when the block in `IO015J_s1_block1.mat` to `block4.mat` was written four times as runs 01 to 04. They are provenance records, not recordings: the signal files they name are not part of this release, because the single retained copy is `sub-IO015J_task-sleep_ieeg.eeg`. Do not count or load them as additional data. This release therefore contains 48 header files (44 current, 4 superseded) and 48 marker files.
+`derivatives/superseded_headers/` keeps four de-identified BrainVision headers and their four marker files from an earlier revision, when the block in `IO015J_s1_block1.mat` to `block4.mat` was written four times as runs 01 to 04. The four `.eeg` entries beside them are git-annex pointers to the same stored object as `sub-IO015J_task-sleep_ieeg.eeg`, so each header resolves. They are provenance records, not four more recordings. Do not count or analyse them as additional data. This release therefore contains 48 header files (44 current, 4 superseded) and 48 marker files.
 
 ## Acquisition and conversion
 
