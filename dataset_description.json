@@ -42,5 +42,6 @@
     "NREM sleep",
     "interictal"
   ],
-  "Version": "1.0.10"
+  "Version": "1.0.10",
+  "DatasetDOI": "10.82901/nemar.nm000568"
 }
