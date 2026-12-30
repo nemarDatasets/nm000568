@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
-  "description": "This BIDS-iEEG dataset contains 44 BrainVision stereo-EEG recordings of interictal NREM sleep from 12 participants with focal epilepsy. It is a subset of the 46-patient cohort studied by Weiss et al. (2022), comprising the blocks the author released on Zenodo for figure generation on delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. The recordings come from UCLA and Thomas Jefferson University. Each is an approximately ten-minute block, and together they span about 7.33 hours.",
-  "methods_description": "Interictal NREM sleep blocks of about ten minutes were recorded with Nihon Kohden JE-120 systems (0.1–600 Hz bandwidth, 2000 Hz sampling). UCLA used a scalp Fz reference and Thomas Jefferson University used a white-matter contact reference. MATLAB signal arrays were converted to float32 BrainVision format in microvolts, with scaling inferred from the peak absolute value of each array.",
+  "description": "This BIDS-iEEG dataset contains 44 BrainVision stereo-EEG recordings of interictal NREM sleep from 12 patients with focal epilepsy, a subset of the 46 patients studied in Weiss et al. (2022). The recordings, about 7.33 hours in total, were released to support figure generation for a study of delta oscillation coupled propagating fast ripples that precede epileptiform discharges. Data come from two clinical centers, Thomas Jefferson University and UCLA. Electrode coordinates are not available (marked n/a in the electrode tables). The derivatives folder also keeps four superseded BrainVision headers and their marker files from an earlier revision as provenance records; they are not additional recordings.",
+  "methods_description": "Recordings were acquired on Nihon Kohden JE-120 systems (0.1-600 Hz bandwidth) at a 2000 Hz sampling rate. UCLA used a scalp Fz reference and Thomas Jefferson University used a white-matter contact reference. Each recording is an approximately ten-minute block of interictal NREM sleep. MATLAB signal arrays were converted to float32 BrainVision files in microvolts, with scaling inferred from the peak absolute value.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,18 +15,10 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "epilepsy"
     },
     {
       "term": "focal epilepsy"
-    },
-    {
-      "term": "sleep"
     },
     {
       "term": "fast ripples"
@@ -35,16 +27,19 @@
       "term": "high-frequency oscillations"
     },
     {
+      "term": "delta oscillations"
+    },
+    {
+      "term": "epileptiform discharges"
+    },
+    {
       "term": "NREM sleep"
     },
     {
       "term": "interictal"
     },
     {
-      "term": "delta oscillations"
-    },
-    {
-      "term": "epileptiform discharges"
+      "term": "intracranial EEG"
     }
   ],
   "related_identifiers": [
@@ -61,7 +56,7 @@
     {
       "identifier": "10.1016/j.nbd.2022.105928",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000568",
@@ -93,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "629c400bd1d055fb0065086eb54baf11faa34bb5af778fe6ca18d20ada8fa059"
+  "source_hash": "aeffc21e10c304e479ad2bc55983205c48bd54b4b382b9b52322d95f23a86572"
 }
