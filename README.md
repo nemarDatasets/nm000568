@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000568-blue)](https://doi.org/10.82901/nemar.nm000568)
+
 # Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges
 
 This raw BIDS-iEEG dataset contains 44 BrainVision recordings from 12 participants with focal epilepsy. These are the interictal NREM sleep blocks released for figure generation, a subset of the 46 patients studied by Weiss et al. (2022). Together the blocks span 7.33334 hours. Each recording contains one uninterrupted sequence of samples from a single source array. Runs are separate blocks and should not be concatenated as a continuous night.
