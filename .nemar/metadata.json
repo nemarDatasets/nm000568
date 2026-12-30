@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
-  "description": "Interictal NREM sleep stereo-EEG recordings from 12 patients with focal epilepsy, a subset of the 46 patients studied by Weiss et al. (2022). The 44 BrainVision recordings span about 7.3 hours and were released for figure generation. The source study examined delta oscillation coupled propagating fast ripples that precede epileptiform discharges. The data were converted from MATLAB files and organized in BIDS-iEEG format.",
-  "methods_description": "Recordings were acquired at UCLA and Thomas Jefferson University with Nihon Kohden JE-120 systems (0.1-600 Hz bandwidth, 2000 Hz sampling). Each block is roughly ten minutes of interictal NREM sleep. UCLA used a scalp Fz reference and TJU used a white-matter contact reference. MATLAB arrays were converted to float32 BrainVision files in microvolts, with scaling inferred from the peak absolute value.",
+  "description": "Raw BIDS-iEEG dataset of 44 BrainVision stereo-EEG recordings from 12 patients with focal epilepsy, comprising roughly ten-minute interictal NREM sleep blocks totaling about 7.3 hours. The data support figure generation for a study of delta-oscillation-coupled propagating fast ripples that precede epileptiform discharges. Recordings were acquired at Thomas Jefferson University and UCLA and form a subset of the 46 patients in the original study.",
+  "methods_description": "Intracranial (stereo-EEG) recordings were acquired with Nihon Kohden JE-120 systems (0.1-600 Hz bandwidth) at 2000 Hz. UCLA used a scalp Fz reference and Thomas Jefferson University used a white-matter contact reference. Source MATLAB signal blocks were converted to float32 BrainVision format in microvolts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,9 +29,6 @@
     },
     {
       "term": "interictal"
-    },
-    {
-      "term": "intracranial EEG"
     }
   ],
   "related_identifiers": [
@@ -80,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "aeffc21e10c304e479ad2bc55983205c48bd54b4b382b9b52322d95f23a86572"
+  "source_hash": "360372a06f9fbda441ebb455366e1b5b5de033e22577cf31c500278d8b2f0e18"
 }
