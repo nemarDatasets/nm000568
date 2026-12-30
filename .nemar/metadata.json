@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Delta Oscillation Coupled Propagating Fast Ripples Precede Epileptiform Discharges",
-  "description": "This BIDS-iEEG dataset contains 44 BrainVision stereo-EEG recordings of interictal NREM sleep from 12 patients with focal epilepsy, a subset of the 46 patients studied in Weiss et al. (2022). The recordings, about 7.33 hours in total, were released to support figure generation for a study of delta oscillation coupled propagating fast ripples that precede epileptiform discharges. Data come from two clinical centers, Thomas Jefferson University and UCLA. Electrode coordinates are not available (marked n/a in the electrode tables). The derivatives folder also keeps four superseded BrainVision headers and their marker files from an earlier revision as provenance records; they are not additional recordings.",
-  "methods_description": "Recordings were acquired on Nihon Kohden JE-120 systems (0.1-600 Hz bandwidth) at a 2000 Hz sampling rate. UCLA used a scalp Fz reference and Thomas Jefferson University used a white-matter contact reference. Each recording is an approximately ten-minute block of interictal NREM sleep. MATLAB signal arrays were converted to float32 BrainVision files in microvolts, with scaling inferred from the peak absolute value.",
+  "description": "Interictal NREM sleep stereo-EEG recordings from 12 patients with focal epilepsy, a subset of the 46 patients studied by Weiss et al. (2022). The 44 BrainVision recordings span about 7.3 hours and were released for figure generation. The source study examined delta oscillation coupled propagating fast ripples that precede epileptiform discharges. The data were converted from MATLAB files and organized in BIDS-iEEG format.",
+  "methods_description": "Recordings were acquired at UCLA and Thomas Jefferson University with Nihon Kohden JE-120 systems (0.1-600 Hz bandwidth, 2000 Hz sampling). Each block is roughly ten minutes of interictal NREM sleep. UCLA used a scalp Fz reference and TJU used a white-matter contact reference. MATLAB arrays were converted to float32 BrainVision files in microvolts, with scaling inferred from the peak absolute value.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,22 +14,15 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "epilepsy"
-    },
-    {
-      "term": "focal epilepsy"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
       "term": "fast ripples"
     },
     {
       "term": "high-frequency oscillations"
-    },
-    {
-      "term": "delta oscillations"
-    },
-    {
-      "term": "epileptiform discharges"
     },
     {
       "term": "NREM sleep"
